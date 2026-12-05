@@ -1,5 +1,5 @@
 {
-  "_about": "Visual attributes checked by looking at each sheet, 2026-12-05. detail: 1 = big shapes, light background, fine for crayons and young children; 2 = moderate; 3 = dense background or small spaces, suits colored pencils, older children and adults. The scale is site-wide, not relative to the set. notes: only facts that copy tends to get wrong (how many animals, what is actually in the frame). A sheet without an entry has not been checked yet, and copy must not make difficulty claims about it.",
+  "_about": "Visual attributes checked by looking at each sheet, 2026-12-05. detail: 1 = big shapes, light background, fine for crayons and young children; 2 = moderate; 3 = dense background or small spaces, suits colored pencils, older children and adults. The scale is site-wide, not relative to the set. notes: only facts that copy tends to get wrong (how many animals, what is actually in the frame). All 470 sheets checked, 2026-12-05: 60 by eye in the pilot, 410 by subagents against a calibration sheet, then spot-checked by eye (15 random sheets across the three levels, all 19 proposed renames). Notes state what is there; they never carry corrections like 'no cactus', because those leak into copy.",
   "cat-coloring-pages": [
     {
       "detail": 1,
@@ -87,7 +87,7 @@
   "halloween-coloring-pages": [
     {
       "detail": 1,
-      "notes": "two stacked jack-o-lanterns and one ghost, stars and bats"
+      "notes": "two stacked carved pumpkins and one ghost, stars and bats"
     },
     {
       "detail": 2,
@@ -203,7 +203,7 @@
     },
     {
       "detail": 2,
-      "notes": "one young unicorn among oversized flowers. There is no second, adult unicorn."
+      "notes": "one young unicorn among oversized flowers"
     },
     {
       "detail": 2,
@@ -250,6 +250,1728 @@
     {
       "detail": 3,
       "notes": "four dinosaurs of different species drinking at water"
+    }
+  ],
+  "adult-coloring-pages-to-print": [
+    {
+      "detail": 3,
+      "notes": "One armchair with a blanket and pillow, a round side table with a teacup and books, a patterned rug, bookshelves, potted plants and a window with a garden view."
+    },
+    {
+      "detail": 3,
+      "notes": "A curved staircase with a balcony railing, tall bookshelves, a fireplace, one armchair, side tables, a patterned rug and potted plants."
+    },
+    {
+      "detail": 3,
+      "notes": "A glass dome ceiling with hanging plants, an arched doorway, a tiled path and large leafy and flowering plants filling the frame."
+    },
+    {
+      "detail": 3,
+      "notes": "A tiered fountain in a stone courtyard, one small table with two chairs, a building with arched windows and stairs, climbing vines and flower beds."
+    },
+    {
+      "detail": 3,
+      "notes": "One cottage with a shingled roof, tall pine trees, a stepping-stone path, large mushrooms, ferns and flowers."
+    },
+    {
+      "detail": 3,
+      "notes": "A sewing machine on a desk, a dress form, shelves of fabric and sewing supplies, a patterned curtain, a quilt, baskets and a rug."
+    },
+    {
+      "detail": 3,
+      "notes": "Three seahorses with many small fish, seaweed, coral, shells and a starfish filling the page."
+    },
+    {
+      "detail": 3,
+      "notes": "One large teapot and two teacups on a fringed cloth, with lemon slices, a small bowl and flowers in a vase."
+    },
+    {
+      "detail": 3,
+      "notes": "A rooftop patio with a city skyline, a bench with cushions, a low table, lanterns, a pergola, tiled floor and many potted flowers and plants."
+    },
+    {
+      "detail": 3,
+      "notes": "Four butterflies among large flowers, leaves and swirling vines filling the page."
+    }
+  ],
+  "animal-coloring-pages": [
+    {
+      "detail": 1,
+      "notes": "One young deer with a small bird on a branch, one squirrel and one rabbit, with leaves and flowers around the edges."
+    },
+    {
+      "detail": 2,
+      "notes": "One otter sitting on a rock in the water, with lily pads, cattails, a water lily, trees and bushes behind."
+    },
+    {
+      "detail": 2,
+      "notes": "Two otters, one in the water reaching toward the other on a rock, with large leaves, lily pads, grasses and branches."
+    },
+    {
+      "detail": 2,
+      "notes": "One platypus swimming underwater with bubbles, a pebbly bottom, water plants and a log and foliage above the water line."
+    },
+    {
+      "detail": 2,
+      "notes": "One quokka standing upright beside two spiky banksia-style plants, with a shoreline, hills, clouds and trees behind."
+    },
+    {
+      "detail": 3,
+      "notes": "One platypus swimming in a stream with a waterfall, rocks, pebbles, water plants and leafy branches with blossoms."
+    },
+    {
+      "detail": 2,
+      "notes": "One frog with large eyes sitting on a big leaf, with more large leaves and hanging vines around it."
+    },
+    {
+      "detail": 2,
+      "notes": "Three quokkas, one large in front and two smaller ones behind, with a tree, hills, flowers and grasses."
+    },
+    {
+      "detail": 2,
+      "notes": "One giraffe bending down to drink at a pond with its reflection in the water, an acacia tree, grassland and clouds."
+    },
+    {
+      "detail": 2,
+      "notes": "One cuttlefish on the seabed with coral, rocks, seaweed, a cliff coastline and clouds in the background."
+    }
+  ],
+  "anime-coloring-pages": [
+    {
+      "detail": 2,
+      "notes": "One girl standing with a long ponytail, a shoulder bag and boots, with cherry blossom branches at the top and falling petals."
+    },
+    {
+      "detail": 2,
+      "notes": "One young traveler in a cape standing on a cliff edge, with mountains, a winding valley and clouds behind."
+    },
+    {
+      "detail": 3,
+      "notes": "One girl in a school-style uniform sitting and reading, with a backpack, a blossoming tree, a large building with a fountain and flower beds."
+    },
+    {
+      "detail": 3,
+      "notes": "One girl in a witch hat watering a large flower, with more big flowers, leaves and hanging fruit around her."
+    },
+    {
+      "detail": 2,
+      "notes": "One boy sitting cross-legged playing an acoustic guitar, with a city skyline, a setting sun, clouds and a potted plant."
+    },
+    {
+      "detail": 3,
+      "notes": "Two girls walking through a night market with hanging lanterns, food stalls, a cobblestone path and large lanterns on the ground."
+    },
+    {
+      "detail": 2,
+      "notes": "One pilot seen from the side in a spaceship seat, with a control panel and a window showing a ringed planet and other planets."
+    },
+    {
+      "detail": 3,
+      "notes": "One elf-like woman holding a staff, with one deer wearing a necklace, standing among large trees, leaves and plants."
+    },
+    {
+      "detail": 3,
+      "notes": "One boy with goggles holding a wrench at a gear machine, with one small robot beside him, shelves, gears, tools and a toolbox."
+    },
+    {
+      "detail": 2,
+      "notes": "One girl jumping with her arm raised to hit a volleyball, with a net, a window and a court wall behind."
+    }
+  ],
+  "axolotl-coloring-page": [
+    {
+      "detail": 1,
+      "notes": "One axolotl swimming with an open smile, surrounded by bubbles, stars, seaweed and pebbles."
+    },
+    {
+      "detail": 2,
+      "notes": "One axolotl swimming among tall seaweed, with rocks, small plants and bubbles."
+    },
+    {
+      "detail": 1,
+      "notes": "One axolotl wearing a party hat, with three balloons tied together, seaweed and bubbles."
+    },
+    {
+      "detail": 2,
+      "notes": "Two axolotls in a cave with an arched rock opening, crystal clusters, pebbles and small plants."
+    },
+    {
+      "detail": 2,
+      "notes": "One axolotl resting on a lily pad, with two dragonflies, tall cattails, a water lily flower and a second lily pad."
+    },
+    {
+      "detail": 2,
+      "notes": "One axolotl wearing a small backpack and reaching toward a flower, with seaweed, large flowers, coral and a spotted rock."
+    },
+    {
+      "detail": 2,
+      "notes": "One axolotl beside a sandcastle with towers and a flag, with shells, a starfish, seaweed and bubbles."
+    },
+    {
+      "detail": 2,
+      "notes": "One axolotl asleep on a cushion inside a large open clam shell, with bubbles, small shells and seaweed."
+    },
+    {
+      "detail": 3,
+      "notes": "One axolotl in a chef hat preparing food on a platter, with kitchen shelves, utensils, a bowl of vegetables, a carrot and a pepper."
+    },
+    {
+      "detail": 2,
+      "notes": "Five axolotls with swim rings and floats, among bubbles."
+    }
+  ],
+  "bird-coloring-pages": [
+    {
+      "detail": 3,
+      "notes": "One bird perched on a blossoming branch, with two butterflies, berries and leaves."
+    },
+    {
+      "detail": 3,
+      "notes": "One bird perched on a branch next to an empty woven nest, with blossoms and buds around."
+    },
+    {
+      "detail": 3,
+      "notes": "Two hummingbirds hovering near large trumpet-shaped flowers and leaves."
+    },
+    {
+      "detail": 2,
+      "notes": "One owl perched on a thick branch, with oak leaves, acorns and small stars in the background."
+    },
+    {
+      "detail": 3,
+      "notes": "One peacock with a fully open tail, with flowers and leaves around the lower part of the page."
+    },
+    {
+      "detail": 3,
+      "notes": "Two parrots perched together, with large tropical leaves, a pineapple and other fruit."
+    },
+    {
+      "detail": 2,
+      "notes": "One kingfisher perched on a branch over a pond, with three fish in the water, cattails and rocks."
+    },
+    {
+      "detail": 2,
+      "notes": "One duck with three ducklings swimming among lily pads, water lilies and cattails."
+    },
+    {
+      "detail": 2,
+      "notes": "One woodpecker clinging to a large tree trunk, with pine branches and pine cones."
+    },
+    {
+      "detail": 3,
+      "notes": "Several small birds around a hanging bird feeder, with a bird bath, flowers and blossoming branches."
+    }
+  ],
+  "car-coloring-pages": [
+    {
+      "detail": 2,
+      "notes": "One sports car on a winding road, with mountains, pine trees, a fence and clouds."
+    },
+    {
+      "detail": 2,
+      "notes": "One small round car on a street, with houses, trees, a street lamp, flowers and a sidewalk."
+    },
+    {
+      "detail": 2,
+      "notes": "One classic convertible on a road beside the sea, with two palm trees, clouds, a stone wall and flowers."
+    },
+    {
+      "detail": 2,
+      "notes": "One electric car plugged into a charger under a solar panel canopy, with wind turbines and a city skyline behind."
+    },
+    {
+      "detail": 2,
+      "notes": "One rally car on a curving mountain road, with mountains, rocks, pine trees and bushes."
+    },
+    {
+      "detail": 2,
+      "notes": "One SUV with luggage on its roof, with a tent, a campfire, a backpack, a lantern, sleeping rolls and pine trees."
+    },
+    {
+      "detail": 1,
+      "notes": "One open-wheel race car on a curved track, with a checkered banner and tire barriers."
+    },
+    {
+      "detail": 2,
+      "notes": "One vintage car parked in front of a diner with a checkered base, plus a tree and bushes."
+    },
+    {
+      "detail": 2,
+      "notes": "One off-road buggy among rocks in a desert, with two tall cacti, small cacti, clouds and boulders."
+    },
+    {
+      "detail": 2,
+      "notes": "Three cars on display in a showroom, with potted plants, a tiled floor and a geometric wall."
+    }
+  ],
+  "christmas-coloring-pages-for-adults": [
+    {
+      "detail": 3,
+      "notes": "One lantern with a candle at the center, framed by poinsettias, bells, ornaments, pine cones and pine branches."
+    },
+    {
+      "detail": 3,
+      "notes": "One decorated Christmas tree with a star on top, ornaments, ribbons and candles, with many wrapped gifts at its base."
+    },
+    {
+      "detail": 3,
+      "notes": "A stone fireplace with a fire, several hanging stockings, a garland and lanterns on the mantel, a potted plant and wrapped gifts."
+    },
+    {
+      "detail": 3,
+      "notes": "One round wreath of holly and pine with a large bow at the top, bells, and snowflakes."
+    },
+    {
+      "detail": 3,
+      "notes": "A snowy market street with decorated stalls, string lights, lamps, a church tower, a barrel and a cobblestone path."
+    },
+    {
+      "detail": 3,
+      "notes": "One gingerbread house covered in candy and icing, with a candy-lined stone path and lollipops."
+    },
+    {
+      "detail": 3,
+      "notes": "A sleigh piled with gifts in a snowy pine forest, with one fawn lying down, two rabbits, one fox, one squirrel and a small bird."
+    },
+    {
+      "detail": 3,
+      "notes": "A holiday table with three candles, plates, glasses, a fruit bowl, crackers, cutlery and pine branches."
+    },
+    {
+      "detail": 3,
+      "notes": "Several hanging ornaments and bells with bows, pine branches and snowflakes arranged together."
+    },
+    {
+      "detail": 3,
+      "notes": "One double front door with a wreath, garlands, two lanterns, two snowy potted trees and stone steps."
+    }
+  ],
+  "coloring-pages-for-teens": [
+    {
+      "detail": 3,
+      "notes": "Headphones and two sneakers surrounded by flowers, checkered flags, lightning bolts and stars."
+    },
+    {
+      "detail": 2,
+      "notes": "Desk with a lamp, potted plant, books, notebook, headphones and a chair, with hanging plants and geometric frames on the wall."
+    },
+    {
+      "detail": 3,
+      "notes": "One boy in a helmet on a skateboard on a park path, with trees, a bench, a street lamp and a city skyline behind."
+    },
+    {
+      "detail": 2,
+      "notes": "Five sneakers scattered among stars, lightning bolts and swirl shapes on a plain background."
+    },
+    {
+      "detail": 3,
+      "notes": "One girl reading on a window seat with cushions, a rainy window, full bookshelf, hanging and potted plants, a mug and a stack of books."
+    },
+    {
+      "detail": 3,
+      "notes": "Empty easel with paint brushes, shelves of pots and books, a table with a stool, a large window, string lights and plants."
+    },
+    {
+      "detail": 3,
+      "notes": "Four friends sitting on a blanket under a tree, one playing guitar, with a fruit basket, a portable radio and bicycles behind."
+    },
+    {
+      "detail": 3,
+      "notes": "A round-roofed treehouse built in a large tree, reached by a rope bridge and a rope ladder, surrounded by leaves, with a telescope on the platform."
+    },
+    {
+      "detail": 2,
+      "notes": "Bed with pillows, nightstand and lamp, guitar, bean bag, bookshelf, wall art, round rug and hanging plant."
+    },
+    {
+      "detail": 2,
+      "notes": "One hiker with a backpack lifting a camera on a rocky ledge, with mountains, pine trees, clouds and flowers."
+    }
+  ],
+  "cute-coloring-pages": [
+    {
+      "detail": 1,
+      "notes": "One smiling cupcake with a strawberry on top, surrounded by hearts and stars on a plain background."
+    },
+    {
+      "detail": 2,
+      "notes": "One puppy and one kitten on a checkered picnic blanket with a basket, a plate of cookies and strawberries, and a drink, with a tree and flowers behind."
+    },
+    {
+      "detail": 1,
+      "notes": "One smiling cloud tipping a watering can over several flowers growing from a small patch of ground."
+    },
+    {
+      "detail": 3,
+      "notes": "One bear in a chef hat, one squirrel and one rabbit baking cookies at a table with a bowl, cookie tray, rolling pin and cutters, with a window and kitchen shelves behind."
+    },
+    {
+      "detail": 1,
+      "notes": "One bear sleeping under a starry blanket on a crescent moon, with a hanging mobile, clouds and stars."
+    },
+    {
+      "detail": 2,
+      "notes": "A large smiling teapot pouring tea at a table with one bunny, one kitten and one mouse, plus cupcakes, teacups and flowers."
+    },
+    {
+      "detail": 2,
+      "notes": "One bunny wearing a scarf riding a bicycle with a flower-filled basket, with clouds, bushes, flowers and a path."
+    },
+    {
+      "detail": 2,
+      "notes": "One cat reading a book in an armchair with a plaid blanket, with a floor lamp, hanging and potted plants, a side table with a mug and a rug."
+    },
+    {
+      "detail": 2,
+      "notes": "A fruit stand with an awning and fruit crates, with five smiling fruit characters: apple, pineapple, pear, watermelon and strawberry."
+    },
+    {
+      "detail": 2,
+      "notes": "Four animals (bunny, raccoon, fox, hedgehog) around a campfire with a tent, logs, pine trees, mountains, moon and stars."
+    }
+  ],
+  "cute-coloring-pages-for-adults": [
+    {
+      "detail": 3,
+      "notes": "Three small animals (a bunny, a hedgehog and a round creature) at a round tea table in a cozy room full of jars, shelves, a stove, teapots and cakes."
+    },
+    {
+      "detail": 3,
+      "notes": "One cat sleeping on a patterned armchair with cushions, tassels and a quilt, with an arched window, bookshelf, plants, books and a pumpkin-shaped pouf."
+    },
+    {
+      "detail": 3,
+      "notes": "One cat sitting outside looking at a bakery window full of cakes, cupcakes and teapots, with flowers, ivy and cobblestones."
+    },
+    {
+      "detail": 3,
+      "notes": "Five animals (fox, rabbit, deer, squirrel, hedgehog) having tea at a table under giant mushrooms, ringed by flowers."
+    },
+    {
+      "detail": 3,
+      "notes": "Glass greenhouse with many potted plants, flowers, butterflies, a watering can and garden tools."
+    },
+    {
+      "detail": 3,
+      "notes": "One owl wearing glasses and holding a book, in front of tall bookshelves, with lamps, a plant and a round rug."
+    },
+    {
+      "detail": 3,
+      "notes": "Several small cottages along a stepping-stone path, with lanterns, trees and dense flowers."
+    },
+    {
+      "detail": 3,
+      "notes": "Shelves of teapots, cups, pots and jars, several with smiling faces, plus a fruit bowl, pitcher and trailing plant."
+    },
+    {
+      "detail": 3,
+      "notes": "Two foxes curled up together among large flowers, ferns and butterflies."
+    },
+    {
+      "detail": 3,
+      "notes": "One mouse sewing at a table with a sewing machine, spools of thread, fabric rolls, baskets, a dress form and shelves."
+    }
+  ],
+  "cute-coloring-pages-for-teens": [
+    {
+      "detail": 3,
+      "notes": "One cat sitting on a cluttered desk with an instant camera, headphones, notebooks, sneakers, plants, string lights and a photo board."
+    },
+    {
+      "detail": 2,
+      "notes": "Bed with pillows and plaid blanket, nightstand with headphones, plants, a fluffy rug with sneakers, cushions and framed wall art."
+    },
+    {
+      "detail": 2,
+      "notes": "One boy in a helmet on a skateboard on a winding park path, with trees, a bench, a street lamp and bushes."
+    },
+    {
+      "detail": 2,
+      "notes": "Desk with an open laptop, lamp, notebooks, pencil holder, drink cup, plants and a heart-back chair, with string lights and a small cat figure on a shelf."
+    },
+    {
+      "detail": 3,
+      "notes": "Two girls holding instant cameras, standing among flower buckets and plants in front of a shop awning."
+    },
+    {
+      "detail": 3,
+      "notes": "Acoustic guitar, record player, shelves of records, headphones, cushions, rug and several plants."
+    },
+    {
+      "detail": 3,
+      "notes": "One girl reading on a window seat with a small cat curled up beside her, with a rainy street outside, a croissant, muffin and drink, and plants."
+    },
+    {
+      "detail": 2,
+      "notes": "A tent and campfire with five woodland animals (deer, fox, rabbit, raccoon and an owl on a branch), plus a backpack, lantern, pine trees, moon and stars."
+    },
+    {
+      "detail": 2,
+      "notes": "Pattern of two sneakers, two backpacks and two cameras, with stars, flowers and swirl shapes on a plain background."
+    },
+    {
+      "detail": 3,
+      "notes": "One girl watering plants on a city balcony, with many potted plants, a small table, a hanging plant and buildings behind."
+    }
+  ],
+  "cute-kawaii-coloring-pages": [
+    {
+      "detail": 1,
+      "notes": "Five smiling treats: a milkshake, a cupcake, a macaron, a donut and a strawberry, with hearts and stars."
+    },
+    {
+      "detail": 2,
+      "notes": "Several smiling fruit characters (strawberries, oranges and others) on a checkered picnic cloth with a basket, a drink and flowers."
+    },
+    {
+      "detail": 1,
+      "notes": "One cat sleeping on a crescent moon with clouds and stars."
+    },
+    {
+      "detail": 2,
+      "notes": "Three smiling bubble tea cups with straws, surrounded by fruit slices, strawberries, grapes and an orange."
+    },
+    {
+      "detail": 1,
+      "notes": "One smiling frog sitting in front of a large spotted mushroom, with raindrops, flowers and grass."
+    },
+    {
+      "detail": 1,
+      "notes": "Four smiling breakfast characters: toast, a glass with a straw, a fried egg and a stack of pancakes."
+    },
+    {
+      "detail": 1,
+      "notes": "One smiling cloud tipping a watering can over several smiling flowers, with a rainbow and clouds behind."
+    },
+    {
+      "detail": 2,
+      "notes": "One bear mixing in a bowl, with a tray of cookies, rolling pin, jars, a window with curtains and shelves."
+    },
+    {
+      "detail": 1,
+      "notes": "A smiling ringed planet with a rocket, two crescent moons, shooting stars and many small stars."
+    },
+    {
+      "detail": 1,
+      "notes": "Five smiling school items: a backpack, notebook, pencil, ruler and eraser, with hearts and sparkles."
+    }
+  ],
+  "detailed-coloring-pages": [
+    {
+      "detail": 3,
+      "notes": "One owl perched among dense flowers, with butterflies."
+    },
+    {
+      "detail": 3,
+      "notes": "Library with a large curved staircase, tall arched windows, bookshelves, lanterns, plants, a globe and a small table."
+    },
+    {
+      "detail": 3,
+      "notes": "Glass greenhouse packed with large leafy plants, hanging pots, butterflies, a watering can and garden tools."
+    },
+    {
+      "detail": 3,
+      "notes": "Several treehouses in large trees linked by rope bridges and stairs, with mushrooms and flowers below."
+    },
+    {
+      "detail": 3,
+      "notes": "One large sea turtle with several small fish, seaweed, coral, shells and a starfish."
+    },
+    {
+      "detail": 3,
+      "notes": "One log cabin with a stone path, mountains, pine trees and many flowers."
+    },
+    {
+      "detail": 3,
+      "notes": "Bakery interior with a display case of pastries, shelves of bread, a tiered cake stand, baskets and an arched window."
+    },
+    {
+      "detail": 3,
+      "notes": "One large brass telescope with an armillary sphere, globes, gears, star charts and a domed ceiling with planets."
+    },
+    {
+      "detail": 3,
+      "notes": "Ornate iron gate under a rose-covered arch, with lanterns, a stone path, birds and roses."
+    },
+    {
+      "detail": 3,
+      "notes": "Dock scene with a lighthouse, a large sailboat and a smaller one, a rowboat, a house, seagulls, ropes, a life ring and lobster traps."
+    }
+  ],
+  "dog-coloring-pages": [
+    {
+      "detail": 1,
+      "notes": "One sitting puppy with a ball and a bone, three butterflies and a few flowers."
+    },
+    {
+      "detail": 2,
+      "notes": "One puppy playing next to a ball, with a wooden fence, a tree, bushes and grass."
+    },
+    {
+      "detail": 2,
+      "notes": "One dachshund walking among flowers, with three butterflies."
+    },
+    {
+      "detail": 1,
+      "notes": "One puppy sitting in a woven basket with a blanket, on a plain background."
+    },
+    {
+      "detail": 2,
+      "notes": "One dog leaping through a meadow of tall flowers."
+    },
+    {
+      "detail": 2,
+      "notes": "One dog running through shallow water on a beach with a frisbee in its mouth, with palm trees, clouds, a shell and a starfish."
+    },
+    {
+      "detail": 1,
+      "notes": "Two puppies pulling on a rope toy on a round rug."
+    },
+    {
+      "detail": 2,
+      "notes": "One dog sleeping on a round bed in front of a brick fireplace with a fire, with a candle and a plant on the mantel."
+    },
+    {
+      "detail": 2,
+      "notes": "One dog wearing a backpack with a bedroll, walking on a trail with pine trees, mountains and rocks."
+    },
+    {
+      "detail": 2,
+      "notes": "Five puppies playing in a fenced yard with a tunnel, a ramp, a ball, a bone and trees."
+    }
+  ],
+  "dragon-coloring-pages": [
+    {
+      "detail": 1,
+      "notes": "One baby dragon sitting beside a small castle with a flag; clouds, stars, rocks and grass tufts around it."
+    },
+    {
+      "detail": 2,
+      "notes": "One dragon flying with wings spread over a range of jagged mountains, with clouds in the sky."
+    },
+    {
+      "detail": 3,
+      "notes": "One dragon with a scaly body sits among large crystal clusters inside a cave with stalactites and a rocky floor."
+    },
+    {
+      "detail": 3,
+      "notes": "One dragon lying down with eyes closed on a hillside, a ruined castle tower on the hilltop behind it, plus clouds, bushes and rocks."
+    },
+    {
+      "detail": 2,
+      "notes": "One young dragon breathing a stream of fire, standing on rocky ground with tall rock formations and grass tufts."
+    },
+    {
+      "detail": 3,
+      "notes": "Two dragons flying around a castle that sits on a floating island, surrounded by clouds."
+    },
+    {
+      "detail": 3,
+      "notes": "One long serpent-style dragon coiled on rocks beside a waterfall and stream, with two fish, reeds and cattails."
+    },
+    {
+      "detail": 3,
+      "notes": "One dragon lying on the ground under giant spotted mushrooms, surrounded by ferns, flowers and leaves."
+    },
+    {
+      "detail": 2,
+      "notes": "One dragon curled asleep around an open treasure chest filled with coins and jewels."
+    },
+    {
+      "detail": 2,
+      "notes": "One dragon and one child in armor sit by a campfire; the child roasts a marshmallow, with a sword and shield on the ground and rocks around the fire."
+    }
+  ],
+  "easter-coloring-pages": [
+    {
+      "detail": 2,
+      "notes": "One bunny sitting beside a basket of decorated eggs, with two butterflies, tulips, daffodils and flowers."
+    },
+    {
+      "detail": 3,
+      "notes": "One bunny walking and carrying a basket of eggs along a stone path, with two butterflies, a tree, tulips and other flowers filling the background."
+    },
+    {
+      "detail": 2,
+      "notes": "Three chicks hatching from cracked eggshells, with a fourth empty broken shell in front, among tulips, daffodils and crocuses."
+    },
+    {
+      "detail": 3,
+      "notes": "One large woven basket with a bow, full of patterned eggs, with several more eggs in front, two vases of tulips and daffodils, and flowers."
+    },
+    {
+      "detail": 3,
+      "notes": "Three children walking along a garden path hunting eggs and carrying baskets, with one bunny at bottom right, trees, a fence, flowers and a few eggs in the grass."
+    },
+    {
+      "detail": 2,
+      "notes": "One bunny wearing an apron and painting an egg, with a basket of decorated eggs, a paint tray, a cup of brushes, flowers and a branch with blossoms."
+    },
+    {
+      "detail": 3,
+      "notes": "One large basket with a big bow, filled with several decorated eggs and tulips, with ribbons curling around the base."
+    },
+    {
+      "detail": 3,
+      "notes": "Two bunnies sitting on a stone path in front of a wooden garden gate, with a flower-covered arch, a fence and many flowers."
+    },
+    {
+      "detail": 2,
+      "notes": "A round wreath of flowers and leaves with an empty center, three decorated eggs and three small birds placed around it."
+    },
+    {
+      "detail": 3,
+      "notes": "Several bunnies and two chicks at a picnic on a checkered blanket with baskets of eggs, carrots, cookies and cupcakes, under a tree with a fence behind."
+    }
+  ],
+  "easy-coloring-pages-for-adults": [
+    {
+      "detail": 2,
+      "notes": "A circular wreath of large magnolia blooms, buds and leaves with an empty center."
+    },
+    {
+      "detail": 2,
+      "notes": "One vase holding a bouquet of three large roses with leaves and small buds."
+    },
+    {
+      "detail": 2,
+      "notes": "A teacup on a saucer, a candle on a dish, an open book and a leafy potted plant arranged together."
+    },
+    {
+      "detail": 2,
+      "notes": "One lighthouse with a small keeper's house on a rocky shore, waves in front, clouds and three seabirds in the sky."
+    },
+    {
+      "detail": 2,
+      "notes": "One large butterfly in the center surrounded by several big blossoms and leaves filling the page."
+    },
+    {
+      "detail": 1,
+      "notes": "One armchair with a blanket and cushion, a floor lamp, a small side table with a cup, and a potted plant."
+    },
+    {
+      "detail": 2,
+      "notes": "One log cabin by a winding river, with mountains, pine trees, clouds and rocks in the foreground."
+    },
+    {
+      "detail": 2,
+      "notes": "Several seashells, a starfish, pebbles, seaweed and waves arranged across the page."
+    },
+    {
+      "detail": 3,
+      "notes": "A heart shape made of many small flowers, leaves and swirls."
+    },
+    {
+      "detail": 3,
+      "notes": "A flower-covered archway over a stepping-stone path, with a garden bench, trees and many flowers beyond."
+    }
+  ],
+  "fall-coloring-pages": [
+    {
+      "detail": 1,
+      "notes": "One fox sitting with eyes closed, with three pumpkins, two mushrooms, acorns and leaves around it."
+    },
+    {
+      "detail": 3,
+      "notes": "Several animals: a fox, a squirrel and an owl in a cart full of pumpkins and corn, with a hedgehog and a rabbit on the ground; barn, tree and leaves behind."
+    },
+    {
+      "detail": 3,
+      "notes": "One squirrel and one hedgehog in a scarf among pumpkins, with a wooden cart, a barrel of apples, a large tree, a fence and falling leaves."
+    },
+    {
+      "detail": 3,
+      "notes": "A fox pushing a wheelbarrow of pumpkins and corn, with a raccoon, a rabbit and a hedgehog riding in it and a squirrel in the tree; windmill, fence and leaves around."
+    },
+    {
+      "detail": 3,
+      "notes": "Four animals (a fox, a squirrel, a rabbit and a hedgehog) around baskets of apples and pumpkins, with a small round-door house, a windmill, a fence and fields."
+    },
+    {
+      "detail": 3,
+      "notes": "An owl on a branch, a deer, a fox, a hedgehog and a squirrel around a cart of pumpkins and a basket of apples, with a windmill and fence in the distance."
+    },
+    {
+      "detail": 3,
+      "notes": "One fox reading a book inside a hollow pumpkin, with a squirrel on top, a hedgehog and a chipmunk, a lantern, sunflowers, pumpkins, acorns and leaves."
+    },
+    {
+      "detail": 3,
+      "notes": "A cart loaded with pumpkins and corn, with one squirrel and one hedgehog in front, a large tree, a fence, pine trees and falling leaves."
+    },
+    {
+      "detail": 3,
+      "notes": "One fox and one squirrel with mugs and one hedgehog around a stump holding a pie, with a cart of pumpkins, apples, a farmhouse and leaves."
+    },
+    {
+      "detail": 3,
+      "notes": "One scarecrow with arms out and a bird on its hat, with a squirrel, a deer, a rabbit, a cart of pumpkins, a barn, a silo, a windmill and a fence."
+    }
+  ],
+  "fall-coloring-pages-for-kids": [
+    {
+      "detail": 1,
+      "notes": "One hedgehog carrying an apple, with two pumpkins, acorns and large leaves around."
+    },
+    {
+      "detail": 2,
+      "notes": "Two children jumping with arms raised above a big pile of leaves, with trees and scattered leaves."
+    },
+    {
+      "detail": 1,
+      "notes": "One squirrel holding an acorn beside two pumpkins and a basket of acorns, with loose acorns and leaves."
+    },
+    {
+      "detail": 2,
+      "notes": "One scarecrow standing between sunflowers and three pumpkins, with birds on its hat and nearby, plus leaves."
+    },
+    {
+      "detail": 2,
+      "notes": "One boy carrying a basket of apples between two apple trees, with two apples on the ground."
+    },
+    {
+      "detail": 2,
+      "notes": "Four animals (a bear, a deer, a hedgehog and a squirrel) in a wagon full of leaves, with a shovel and leaves around."
+    },
+    {
+      "detail": 1,
+      "notes": "A pair of rain boots and one open umbrella, with mushrooms, puddles and leaves."
+    },
+    {
+      "detail": 2,
+      "notes": "One hedgehog holding a bundle of leaves beside a hollow log, with acorns, leaves and a leafy branch."
+    },
+    {
+      "detail": 2,
+      "notes": "A picnic basket of apples, a thermos and an apple on a checkered blanket, with a tree, leaves and hills behind."
+    },
+    {
+      "detail": 1,
+      "notes": "One owl on a branch above three pumpkins, with leaves, a sun and a cloud."
+    }
+  ],
+  "flower-coloring-pages": [
+    {
+      "detail": 3,
+      "notes": "One vase holding a large mixed bouquet of daisies, peonies and other flowers with leaves."
+    },
+    {
+      "detail": 3,
+      "notes": "One vase holding a bouquet of several large sunflowers with daisies and leaves."
+    },
+    {
+      "detail": 3,
+      "notes": "A rose-covered archway over a stone path with several butterflies and flower beds beyond."
+    },
+    {
+      "detail": 2,
+      "notes": "Several tulips next to one watering can, with small flowers, leaves and pebbles at the base."
+    },
+    {
+      "detail": 3,
+      "notes": "One garden bench among tall flowers, daisies and leaves, with a stone path."
+    },
+    {
+      "detail": 2,
+      "notes": "A circular wreath of peonies, leaves and small round buds with an empty center."
+    },
+    {
+      "detail": 3,
+      "notes": "Several lilies, reeds and leaves beside a pond with lily pads and one water lily."
+    },
+    {
+      "detail": 3,
+      "notes": "One window with open shutters and curtains, and a flower box packed with blooming geraniums."
+    },
+    {
+      "detail": 3,
+      "notes": "Many poppies of different sizes in a field of grass with clouds above."
+    },
+    {
+      "detail": 3,
+      "notes": "Several large dahlias with sprigs of lavender and leaves."
+    }
+  ],
+  "flower-coloring-pages-for-adults": [
+    {
+      "detail": 3,
+      "notes": "One tied bouquet with twine at the stems, holding roses, peonies, a dahlia, lavender and eucalyptus leaves."
+    },
+    {
+      "detail": 3,
+      "notes": "A dense bouquet of roses and peonies with eucalyptus leaves, buds and curling tendrils filling the page."
+    },
+    {
+      "detail": 3,
+      "notes": "Three large sunflowers with many poppies, daisies, tall grasses and several butterflies."
+    },
+    {
+      "detail": 3,
+      "notes": "Several lilies and irises with ferns and leaves filling the page."
+    },
+    {
+      "detail": 3,
+      "notes": "An arched trellis covered with roses and hanging wisteria, with a stone path and flowers at the base."
+    },
+    {
+      "detail": 3,
+      "notes": "A branch of magnolia blossoms and leaves with four small birds perched on it."
+    },
+    {
+      "detail": 3,
+      "notes": "Several dahlias and chrysanthemums with berries and leaves filling the page."
+    },
+    {
+      "detail": 3,
+      "notes": "Several hibiscus flowers and orchids with large tropical leaves and three butterflies."
+    },
+    {
+      "detail": 3,
+      "notes": "A round cluster of wildflowers with lavender sprigs and leaves, with white space around it."
+    },
+    {
+      "detail": 3,
+      "notes": "A cottage garden with a cottage in the corner, a stepping-stone path, tall foxgloves, hydrangeas and a watering can."
+    }
+  ],
+  "food-coloring-pages": [
+    {
+      "detail": 3,
+      "notes": "Tiered stand with three cupcakes, a smiling teapot, a croissant, a stack of cookies, cherries and strawberries, and a large cupcake; small flowers fill the gaps."
+    },
+    {
+      "detail": 2,
+      "notes": "One stack of pancakes with berries and syrup, a plate of bacon and eggs, a basket of toast, a glass of milk, a vase of flowers and bowls of berries."
+    },
+    {
+      "detail": 3,
+      "notes": "Several tacos in the center, surrounded by halved avocados, peppers, lime slices, cilantro and two bowls, filling the page."
+    },
+    {
+      "detail": 3,
+      "notes": "Four-tier wooden shelf holding baskets of rolls, loaves, cupcakes, cookies, baguettes and three pies, with a heart on top."
+    },
+    {
+      "detail": 3,
+      "notes": "One large woven basket of grapes, apple and bread, with flowers, a banana, an apple, a sandwich, cheese, strawberries and cherries around it."
+    },
+    {
+      "detail": 2,
+      "notes": "One large bowl of spaghetti with basil and tomato slices, plus whole tomatoes, a pepper mill, garlic, sliced bread, a fork and a spoon."
+    },
+    {
+      "detail": 3,
+      "notes": "Several baskets packed with broccoli, peppers, leafy greens, carrots, tomatoes, cucumbers, radishes, onions and potatoes, with cabbage and zucchini in front."
+    },
+    {
+      "detail": 3,
+      "notes": "One layer cake with a slice cut out, an ice cream sundae, macarons, a cupcake, two cake slices and strawberries on doily-style plates."
+    },
+    {
+      "detail": 3,
+      "notes": "One large soup pot with a ladle, two soup bowls, a pepper, a tomato, garlic, carrots and herbs around it."
+    },
+    {
+      "detail": 2,
+      "notes": "A pineapple, a watermelon with a cut slice, a bunch of grapes, oranges, a halved orange and an apple, with leaves around them."
+    }
+  ],
+  "halloween-coloring-pages-for-adults": [
+    {
+      "detail": 3,
+      "notes": "Abstract interlocking knot pattern filling the whole page."
+    },
+    {
+      "detail": 3,
+      "notes": "One tall gothic mansion behind an ornate iron gate, with bare twisted trees, bats, a moon, pumpkins and a cobblestone path."
+    },
+    {
+      "detail": 3,
+      "notes": "Three shelves of potion bottles, candles, crystals and herbs inside an arched frame, with pumpkins, a mortar and a crystal ball at the bottom."
+    },
+    {
+      "detail": 3,
+      "notes": "Large carved pumpkin with a second pumpkin on top, flanked by two lanterns, with mushrooms and maple leaves."
+    },
+    {
+      "detail": 3,
+      "notes": "Gothic library with tall bookshelves, a chandelier, an arched window, a chair, stacked books, an open book, keys, candles and a lantern; several ravens perch around the room."
+    },
+    {
+      "detail": 3,
+      "notes": "Cemetery with an iron gate, several gravestones including a cross, a stone path, climbing roses, bats and a moon."
+    },
+    {
+      "detail": 3,
+      "notes": "Cottage kitchen with one large cauldron, one fluffy cat, hanging herbs, shelves of bottles, pumpkins, a mortar and a window."
+    },
+    {
+      "detail": 3,
+      "notes": "One black cat with an ornate jeweled collar and filigree pattern, sitting beside a lantern and a pumpkin, with a crescent moon, stars and flowers."
+    },
+    {
+      "detail": 3,
+      "notes": "Glass greenhouse interior with an open door, a stone path, vines, pumpkins, a watering can, a shovel and a lantern."
+    },
+    {
+      "detail": 3,
+      "notes": "Two decorated masquerade masks with feathers, a lit candle, two pumpkins, keys, lace and leaves."
+    }
+  ],
+  "horse-coloring-pages": [
+    {
+      "detail": 2,
+      "notes": "One horse trotting through a flower-filled meadow, with rolling hills and a wooden fence behind."
+    },
+    {
+      "detail": 2,
+      "notes": "One horse trotting in a field of tall wildflowers, with clouds and bushes behind."
+    },
+    {
+      "detail": 1,
+      "notes": "One cartoon-style pony standing beside an apple tree with a wooden fence, apples on the ground and a few flowers."
+    },
+    {
+      "detail": 2,
+      "notes": "Two horses, an adult and a smaller foal, standing in front of a barn and wooden fence, with a tree behind."
+    },
+    {
+      "detail": 2,
+      "notes": "One horse galloping through shallow water on a beach, with splashes, waves and clouds."
+    },
+    {
+      "detail": 2,
+      "notes": "One horse standing among rocks, with pine trees and a mountain range behind."
+    },
+    {
+      "detail": 3,
+      "notes": "One horse wearing a flower garland around its neck, surrounded by many blossoms and flowering bushes."
+    },
+    {
+      "detail": 3,
+      "notes": "Two horses lowering their heads to drink from a stream, with rocks, trees and a woodland behind."
+    },
+    {
+      "detail": 2,
+      "notes": "One cartoon-style pony in front of an open stable door, with two hay bales, two buckets and a pile of hay."
+    },
+    {
+      "detail": 1,
+      "notes": "One horse standing on a small grassy hill with big clouds behind and a few grass tufts and flowers."
+    }
+  ],
+  "kawaii-coloring-pages": [
+    {
+      "detail": 1,
+      "notes": "A smiling boba cup with a straw, a cloud, a donut and a strawberry, all with faces, surrounded by stars."
+    },
+    {
+      "detail": 1,
+      "notes": "One large strawberry with a face, with hearts and several flowers and leaves around it."
+    },
+    {
+      "detail": 1,
+      "notes": "One sleeping moon face resting on a cloud, surrounded by stars."
+    },
+    {
+      "detail": 1,
+      "notes": "One bubble tea cup with a face and waving arm, with a strawberry, a watermelon slice, citrus slices, leaves and sparkles around it."
+    },
+    {
+      "detail": 2,
+      "notes": "Three mushrooms with faces, one large and two small, under a large fern leaf, with plants and pebbles at the base."
+    },
+    {
+      "detail": 1,
+      "notes": "One toaster with a face and two slices of toast popping up, with puffs of steam and sparkles."
+    },
+    {
+      "detail": 2,
+      "notes": "A smiling cloud with a watering can above a flower bed of several flowers with faces, with raindrops falling."
+    },
+    {
+      "detail": 2,
+      "notes": "One kitten sitting in a polka-dot teacup on a saucer, with two cookies beside it and crumbs."
+    },
+    {
+      "detail": 1,
+      "notes": "One ringed planet with a face, a small rocket and many stars."
+    },
+    {
+      "detail": 2,
+      "notes": "Several dessert characters with faces: a cupcake, a donut, a macaron, a strawberry and a small swirl, with hearts around them."
+    }
+  ],
+  "mandala-coloring-pages-for-adults": [
+    {
+      "detail": 3,
+      "notes": "Round mandala with layered petals and leaf shapes around a central flower."
+    },
+    {
+      "detail": 3,
+      "notes": "Round mandala with a central flower surrounded by leaves and small foliage."
+    },
+    {
+      "detail": 2,
+      "notes": "Round mandala with a geometric flower center and bold, larger petal and diamond shapes."
+    },
+    {
+      "detail": 3,
+      "notes": "Symmetrical mandala of several roses, buds and many fern fronds."
+    },
+    {
+      "detail": 3,
+      "notes": "Circular design with a central sun, moons, planets, rings and stars."
+    },
+    {
+      "detail": 3,
+      "notes": "Dense symmetrical pattern of seashells, small fish, coral and swirls around a central flower."
+    },
+    {
+      "detail": 3,
+      "notes": "Dense symmetrical pattern of oak leaves, acorns and several small mushrooms around a central flower."
+    },
+    {
+      "detail": 3,
+      "notes": "Dense mandala of peacock feathers with eye shapes and layered petals."
+    },
+    {
+      "detail": 2,
+      "notes": "One large six-pointed snowflake with branching arms and diamond shapes, on a plain background."
+    },
+    {
+      "detail": 3,
+      "notes": "Dense round mandala with woven knot bands and layered petals around a central flower."
+    }
+  ],
+  "mermaid-coloring-pages": [
+    {
+      "detail": 2,
+      "notes": "One mermaid sitting on a rock, with several small fish, seaweed, bubbles, shells and a starfish."
+    },
+    {
+      "detail": 3,
+      "notes": "One mermaid resting her chin on her hand on a coral reef, with several tropical fish, coral, shells and a starfish."
+    },
+    {
+      "detail": 3,
+      "notes": "One mermaid in an ornate outfit beside one sea turtle, with seaweed, bubbles, shells and coral."
+    },
+    {
+      "detail": 3,
+      "notes": "One mermaid leaning over an open treasure chest full of jewels and pearls, with seaweed, a starfish, shells and a small fish."
+    },
+    {
+      "detail": 3,
+      "notes": "Two mermaids swimming, with a large open clam shell, many shells, seaweed and bubbles."
+    },
+    {
+      "detail": 3,
+      "notes": "One mermaid beside a tall castle with stairs, with seaweed, several small fish and bubbles."
+    },
+    {
+      "detail": 3,
+      "notes": "One mermaid playing a harp, with several tropical fish, bubbles, seaweed, shells and coral."
+    },
+    {
+      "detail": 3,
+      "notes": "One mermaid wearing a crown, holding a pearl, sitting among open shells filled with pearls, with seaweed, starfish and bubbles."
+    },
+    {
+      "detail": 2,
+      "notes": "One mermaid reaching for a basket of pearls, with open clam shells holding pearls, seaweed and coral."
+    },
+    {
+      "detail": 3,
+      "notes": "One mermaid reaching an arm up toward a moon above the water surface, with light rays, many small fish, seaweed and coral."
+    }
+  ],
+  "monster-truck-coloring-pages": [
+    {
+      "detail": 2,
+      "notes": "One monster truck with flame decals jumping off a dirt mound, with flying dirt chunks."
+    },
+    {
+      "detail": 2,
+      "notes": "One monster truck on top of a pile of tires, with a flag and dirt ground."
+    },
+    {
+      "detail": 2,
+      "notes": "One monster truck in mid-air above a dirt ramp, with a stadium wall and flags behind."
+    },
+    {
+      "detail": 3,
+      "notes": "Two monster trucks with faces in a garage, with tools on the wall, a toolbox, a stool, a jack, a barrel and hanging lights."
+    },
+    {
+      "detail": 2,
+      "notes": "One monster truck with a dragon-like face and spikes splashing through mud, with two flags and small hills."
+    },
+    {
+      "detail": 3,
+      "notes": "One monster truck in a desert, with tall cacti, rock formations, clouds and plants."
+    },
+    {
+      "detail": 3,
+      "notes": "One monster truck on a platform with hay bales, with a ferris wheel, a striped tent and a bunting banner behind."
+    },
+    {
+      "detail": 3,
+      "notes": "One monster truck with a shark-like face driving over a wooden bridge, with pine trees, hills and rocks behind."
+    },
+    {
+      "detail": 2,
+      "notes": "One monster truck with flame decals on a dirt mound, with stadium lights and a crowd stand behind."
+    },
+    {
+      "detail": 2,
+      "notes": "One monster truck in front of a winner's podium with a trophy, with checkered flags, bunting and balloons."
+    }
+  ],
+  "ocean-coloring-pages": [
+    {
+      "detail": 3,
+      "notes": "One sea turtle swimming above a coral reef, with several fish, seaweed, coral, a starfish and shells along the bottom, and bubbles."
+    },
+    {
+      "detail": 3,
+      "notes": "One sea turtle swimming over a dense coral reef, with several striped and spotted fish, seaweed, a starfish and bubbles."
+    },
+    {
+      "detail": 1,
+      "notes": "One smiling dolphin leaping from the waves, one sailboat, a sun, clouds and two small birds. Large wave lines run along the bottom and the sky is mostly empty."
+    },
+    {
+      "detail": 2,
+      "notes": "One smiling octopus in the center with seaweed on both sides. Shells, a starfish, rocks and bubbles lie along the bottom."
+    },
+    {
+      "detail": 3,
+      "notes": "Several whales of different sizes swimming, with small fish, sun rays from the surface, bubbles, seaweed and coral on the sea floor."
+    },
+    {
+      "detail": 2,
+      "notes": "One smiling seal sitting on a rock, with a crashing wave behind it, three seagulls above and three fish and seaweed below the waterline."
+    },
+    {
+      "detail": 3,
+      "notes": "Two crabs and several starfish packed in among shells, sea anemones, small fish, sand dollars and rocks, with patterns filling the whole page."
+    },
+    {
+      "detail": 2,
+      "notes": "One stingray swimming across the page, with bubbles above and coral, seaweed and a large shell on the sea floor."
+    },
+    {
+      "detail": 2,
+      "notes": "One tall lighthouse on a rocky cliff, with one small house beside it, a fence, crashing waves, clouds and several seagulls."
+    },
+    {
+      "detail": 3,
+      "notes": "Two seahorses and several fish (including a clownfish) among tall seaweed, with shells and a starfish along the bottom."
+    }
+  ],
+  "princess-coloring-pages": [
+    {
+      "detail": 1,
+      "notes": "One princess in a long gown with a crown, standing beside one castle tower. Stars, a few bushes and large flowers surround her on a mostly open background."
+    },
+    {
+      "detail": 3,
+      "notes": "One princess in a decorated gown sitting on a window seat reading a book, with a pillow, a curtain and a castle seen through an arched window."
+    },
+    {
+      "detail": 3,
+      "notes": "One princess holding out her gown, surrounded by roses, with a gazebo and a stone path behind her."
+    },
+    {
+      "detail": 2,
+      "notes": "One princess with a crown seated inside an ornate carriage with heart decorations and a lantern, pulled by one horse with a plume."
+    },
+    {
+      "detail": 3,
+      "notes": "Two princesses with crowns sharing tea at a round table with a teapot, cups and cupcakes, in a garden with flowers and castle towers in the distance."
+    },
+    {
+      "detail": 3,
+      "notes": "One princess holding a lantern on a stone path in a forest, with trees, mushrooms, a small bridge, vines and a tiny door in a tree trunk."
+    },
+    {
+      "detail": 3,
+      "notes": "One princess tending one baby dragon sitting on a cushioned basket, with a potion bottle, a bowl, a stool, a stone arch and flowers."
+    },
+    {
+      "detail": 2,
+      "notes": "One princess in a ballet pose with a star-patterned skirt and ballet shoes, with hanging stars and scattered stars around her."
+    },
+    {
+      "detail": 3,
+      "notes": "One princess holding a book in a library with tall bookshelves, a staircase, a globe, a large open book on a desk and a crystal."
+    },
+    {
+      "detail": 3,
+      "notes": "One princess standing in a garden with two peacocks, a tiered fountain, flowers and tall trees behind."
+    }
+  ],
+  "rainbow-coloring-page": [
+    {
+      "detail": 1,
+      "notes": "One large rainbow resting on two clouds, with a smiling sun, stars and raindrops above a hill with several large flowers."
+    },
+    {
+      "detail": 2,
+      "notes": "One rainbow over rolling hills with a winding river, trees, clouds, rocks and several flowers in the foreground."
+    },
+    {
+      "detail": 2,
+      "notes": "One rainbow with a smiling sun beneath it, three sunflowers, a watering can, three butterflies and grass."
+    },
+    {
+      "detail": 1,
+      "notes": "One rainbow ending at one closed treasure chest sitting on clouds, with more clouds and stars around."
+    },
+    {
+      "detail": 2,
+      "notes": "One rainbow with a smiling face over a hillside village of several small cottages, with a winding path, trees and flowers."
+    },
+    {
+      "detail": 2,
+      "notes": "One rainbow over the sea with one sailboat, rolling waves, clouds and three seagulls."
+    },
+    {
+      "detail": 2,
+      "notes": "One rainbow behind one castle on a hill, with a winding path, clouds and flowers in the foreground."
+    },
+    {
+      "detail": 2,
+      "notes": "One rainbow over five forest animals sitting together (a bear, a deer, a fox, a rabbit and a squirrel), with trees, clouds and small flowers."
+    },
+    {
+      "detail": 2,
+      "notes": "One rainbow with raindrops and clouds, two open umbrellas, one pair of rain boots, a puddle, tulips and daffodils."
+    },
+    {
+      "detail": 1,
+      "notes": "One large rainbow on clouds with hearts and stars above, and several flowers along the bottom."
+    }
+  ],
+  "space-coloring-pages": [
+    {
+      "detail": 2,
+      "notes": "One smiling astronaut waving next to one rocket with flames, surrounded by a ringed planet, an Earth-like planet, a moon, an asteroid and stars."
+    },
+    {
+      "detail": 2,
+      "notes": "One astronaut floating and waving beside a space station with solar panels, with a planet surface below and a small moon."
+    },
+    {
+      "detail": 1,
+      "notes": "One large rocket lifting off from a big cloud of smoke, with a ringed planet, several other planets and stars around it."
+    },
+    {
+      "detail": 2,
+      "notes": "One smiling wheeled rover with a solar panel and a robotic arm on the moon, with craters, rocks, mountains and Earth in the sky."
+    },
+    {
+      "detail": 2,
+      "notes": "A sun in the center surrounded by orbit rings and several planets, including ringed ones, plus two comets and stars."
+    },
+    {
+      "detail": 2,
+      "notes": "One astronaut kneeling to pick up moon rocks into a bag, with one lunar lander, many rocks, Earth and stars."
+    },
+    {
+      "detail": 3,
+      "notes": "One domed observatory complex with a telescope, a satellite dish and a second dome, on a mountain with a winding road, trees, planets and a galaxy in the sky."
+    },
+    {
+      "detail": 2,
+      "notes": "One space shuttle flying above a planet with continents, with three satellites and stars."
+    },
+    {
+      "detail": 3,
+      "notes": "Three astronauts tending plants inside a space greenhouse, with tomatoes, peppers, leafy plants, hanging vines and a round window."
+    },
+    {
+      "detail": 2,
+      "notes": "One small robot on a rocky alien landscape with tall rock formations, alien plants, mushrooms, a tower, a ringed planet and other planets."
+    }
+  ],
+  "spring-coloring-pages": [
+    {
+      "detail": 2,
+      "notes": "One smiling bunny in a garden with tulips, daisies and other flowers, a watering can and two butterflies."
+    },
+    {
+      "detail": 3,
+      "notes": "Three ducklings in raincoats and boots walking in the rain, one holding an umbrella, with a small bridge, a blossoming tree, puddles and flowers."
+    },
+    {
+      "detail": 3,
+      "notes": "Three butterflies above a dense meadow of daisies, poppies, lavender and other flowers, with clouds in the sky."
+    },
+    {
+      "detail": 3,
+      "notes": "One girl kneeling to plant seeds in a row of holes, with a watering can, a trowel, a fence, a birdhouse, one small bird and flowers."
+    },
+    {
+      "detail": 3,
+      "notes": "One bird with a twig in its beak perched on a branch beside one woven nest, with blossoms and leaves filling the page."
+    },
+    {
+      "detail": 2,
+      "notes": "One open umbrella and one pair of polka-dot rain boots beside a puddle, with raindrops, clouds, flowers and plants."
+    },
+    {
+      "detail": 3,
+      "notes": "One bunny sitting among tulips and daffodils, with two butterflies above."
+    },
+    {
+      "detail": 3,
+      "notes": "Four people (two adults and two children) having a picnic on a checkered blanket under a blossoming tree, with a basket and a pitcher."
+    },
+    {
+      "detail": 2,
+      "notes": "One wheelbarrow full of tulips, daffodils and pansies, with one watering can and flowers around."
+    },
+    {
+      "detail": 3,
+      "notes": "One cottage with a gate in a garden full of large flowers, with several bees, two ladybugs and trees."
+    }
+  ],
+  "stress-relief-coloring-pages": [
+    {
+      "detail": 3,
+      "notes": "A symmetrical lotus flower design with concentric circles in the center, surrounded by smaller lotus flowers, leaves and swirls."
+    },
+    {
+      "detail": 3,
+      "notes": "Several large water lilies with buds and lily pads, stones and leaves filling the page."
+    },
+    {
+      "detail": 3,
+      "notes": "One armchair with a patterned blanket and an open book, one sleeping cat on a rug, a rainy window, a teacup on a side table, stacked books and several houseplants."
+    },
+    {
+      "detail": 3,
+      "notes": "A winding stepping-stone path through a forest with tall trees, mushrooms, ferns, bushes and distant hills."
+    },
+    {
+      "detail": 3,
+      "notes": "One tiered fountain under a flowering arch, with several small birds, flower pots and dense flowers around the base."
+    },
+    {
+      "detail": 3,
+      "notes": "Wavy lines across the top, with several small fish among tall seaweed, bubbles, and shells and a starfish along the bottom."
+    },
+    {
+      "detail": 3,
+      "notes": "One teapot and two teacups with patterned designs on a table, with lemon slices, a bowl of honey, a bowl of berries and a vase of herbs."
+    },
+    {
+      "detail": 3,
+      "notes": "Mountains with pine trees above a lake that reflects them, with clouds, rocks and grass in the foreground."
+    },
+    {
+      "detail": 3,
+      "notes": "Swirling leaves and several flowers in a flowing, curved pattern that fills the page."
+    },
+    {
+      "detail": 3,
+      "notes": "A shelf of several potted plants beside a window, with a hanging plant, a watering can and more plants on a wooden floor."
+    }
+  ],
+  "summer-coloring-pages": [
+    {
+      "detail": 1,
+      "notes": "One sandcastle with three towers on the shore, with a smiling sun, clouds, one beach ball, one starfish, several shells and waves."
+    },
+    {
+      "detail": 3,
+      "notes": "One girl in a sun hat holding an ice cream cone on a picnic blanket, with a picnic basket, a fruit bowl, a drink, a beach ball, a pinwheel, a palm tree, a beach umbrella and a sailboat."
+    },
+    {
+      "detail": 3,
+      "notes": "Two children each holding an ice cream cone on a picnic blanket, with a basket, a watermelon slice, a lighthouse, the sea and dense flowers."
+    },
+    {
+      "detail": 3,
+      "notes": "A woman and two children eating ice cream and popsicles at a picnic, with one boy flying a kite, one child on a bicycle, a sandcastle, a sailboat and a sun."
+    },
+    {
+      "detail": 3,
+      "notes": "One ice cream cart with a striped canopy, and a family of four (two adults and two children) eating ice cream at a picnic, with a beach ball, a beach umbrella, a sailboat and a sun, and a small sandcastle in the background."
+    },
+    {
+      "detail": 3,
+      "notes": "Three people eating ice cream at a picnic with baskets, with a sandcastle, a child flying a kite, a dolphin, a sailboat, a beach umbrella, a beach ball, a lighthouse and a palm tree."
+    },
+    {
+      "detail": 3,
+      "notes": "One dog wearing a bandana beside one picnic basket holding a watermelon slice, with strawberries, an ice cream cone, a sandcastle, a beach umbrella, a beach ball, a sailboat and flowers."
+    },
+    {
+      "detail": 3,
+      "notes": "Four people (two adults and two children) sitting at a picnic with ice cream and a basket, with a beach umbrella, a child running behind them, a sailboat and a sandcastle."
+    },
+    {
+      "detail": 3,
+      "notes": "A family of four (two adults and two children) eating ice cream at a picnic with a basket, fruit and a pitcher, with a lighthouse, a sailboat, a beach umbrella, a sun and a tree."
+    },
+    {
+      "detail": 3,
+      "notes": "Two children building one large sandcastle on the beach, with a bucket, an ice cream cone, a beach ball, shells and a starfish. Three people picnic in the background, with a beach umbrella, a sailboat and a sun."
+    }
+  ],
+  "summer-coloring-pages-for-kids": [
+    {
+      "detail": 2,
+      "notes": "One sandcastle with three towers and flags on a beach, with a smiling sun, two clouds, waves, a bucket, a shovel, a striped beach ball and several shells."
+    },
+    {
+      "detail": 2,
+      "notes": "Two children, a boy and a girl, building one sandcastle under a large beach umbrella, with a bucket, a small shovel, a starfish and several shells."
+    },
+    {
+      "detail": 1,
+      "notes": "One leaping dolphin, one sailboat, ocean waves with a big splash, and two clouds, on an otherwise empty background."
+    },
+    {
+      "detail": 2,
+      "notes": "One picnic basket full of fruit, a whole watermelon and a watermelon slice, one bowl of berries and fruit, on a checkered blanket with flowers around the edges."
+    },
+    {
+      "detail": 2,
+      "notes": "One boy in a helmet riding a bicycle on a winding path, with trees, a park bench, a sun, bushes and flowers."
+    },
+    {
+      "detail": 2,
+      "notes": "Five animals (a bear, a rabbit, a deer, a hedgehog and a raccoon) sit around one campfire, roasting marshmallows, with one tent, two pine trees, a crescent moon and stars."
+    },
+    {
+      "detail": 1,
+      "notes": "One smiling ice cream cart with a striped canopy, several balloons, ice cream cones and popsicles on top, and two wheels."
+    },
+    {
+      "detail": 2,
+      "notes": "One boy using a watering can on several tall sunflowers, with a butterfly, a fence, bushes and flowers at the bottom."
+    },
+    {
+      "detail": 1,
+      "notes": "One puppy jumping in a round inflatable pool with a large beach ball and water splashes, with a fence and a tree behind it."
+    },
+    {
+      "detail": 2,
+      "notes": "One lighthouse on a rocky point with a small house, one sailboat on the water, waves, two crabs, a starfish and several shells."
+    }
+  ],
+  "thanksgiving-coloring-pages": [
+    {
+      "detail": 2,
+      "notes": "One turkey stands behind a basket of corn, apples and a pumpkin, with one more pumpkin, an apple, acorns and leaves on the ground."
+    },
+    {
+      "detail": 2,
+      "notes": "One turkey stands next to a large basket filled with pumpkins and corn, with several leaves in front."
+    },
+    {
+      "detail": 2,
+      "notes": "A table with two pies, several candles, several pumpkins, a bowl of berries, a vase of leaves and scattered leaves, with a scalloped table runner."
+    },
+    {
+      "detail": 3,
+      "notes": "One large cornucopia overflowing with corn, grapes, pumpkins, a pear, apples, a carrot and a potato, with wheat stalks and many leaves around it."
+    },
+    {
+      "detail": 3,
+      "notes": "Five animals (a deer, a bear, a squirrel, a rabbit and a hedgehog) gather around a stump table with a pie and bowls, under a large oak tree with a woodpecker on the trunk, and leaves and acorns everywhere."
+    },
+    {
+      "detail": 2,
+      "notes": "One pumpkin pie on rolled dough, a mixing bowl with a whisk, two large pumpkins, a utensil crock, a rolling pin, an oven mitt, a measuring cup and spices."
+    },
+    {
+      "detail": 3,
+      "notes": "A porch with a front door and wreath, one rocking chair, hay bales, corn stalks, buckets, many pumpkins and gourds, a pot of flowers, steps and scattered leaves."
+    },
+    {
+      "detail": 2,
+      "notes": "Two children, a boy and a girl, crouch and put leaves into one basket, with many leaves falling around them."
+    },
+    {
+      "detail": 2,
+      "notes": "One turkey walks among tall corn stalks and sunflowers, with pumpkins in the front corners."
+    },
+    {
+      "detail": 2,
+      "notes": "One round wreath made of pumpkins, corn, apples, a sunflower, acorns and leaves, with an empty center."
+    }
+  ],
+  "thanksgiving-coloring-pages-for-kids": [
+    {
+      "detail": 1,
+      "notes": "One turkey stands next to a basket of corn and a pumpkin, with one more pumpkin and several leaves on the ground."
+    },
+    {
+      "detail": 2,
+      "notes": "One turkey stands behind a basket of apples, with two pumpkins, two ears of corn and leaves around it."
+    },
+    {
+      "detail": 3,
+      "notes": "Five animals (a deer, a bear, a fox, a rabbit and a squirrel) sit on a picnic blanket with a pie, a basket and grapes, under a large tree, with pumpkins, leaves and acorns all around."
+    },
+    {
+      "detail": 2,
+      "notes": "One girl with a ponytail stands at a round table, placing a leaf near three candles, with several pumpkins and leaves on the table."
+    },
+    {
+      "detail": 2,
+      "notes": "One large cornucopia with a pumpkin, corn, grapes, a carrot, a tomato, a pear, an apple, berries and wheat stalks, with leaves at the bottom."
+    },
+    {
+      "detail": 2,
+      "notes": "One cat sits on a porch with a rocking chair, stacked hay bales, several pumpkins and gourds, two baskets, a pot of flowers and a hanging plant."
+    },
+    {
+      "detail": 2,
+      "notes": "Two children in overalls load a wooden wagon with pumpkins and corn, with corn stalks behind them, a shovel, a pumpkin and leaves."
+    },
+    {
+      "detail": 1,
+      "notes": "One pumpkin pie with a small pumpkin in the middle, a mixing bowl with a spoon, a pair of oven mitts, a rolling pin and several leaves."
+    },
+    {
+      "detail": 2,
+      "notes": "One turkey walks in a garden with sunflowers and tall corn stalks behind it."
+    },
+    {
+      "detail": 2,
+      "notes": "One round wreath of leaves, corn, acorns and berries with a large bow at the bottom and an empty center."
+    }
+  ],
+  "truck-coloring-pages": [
+    {
+      "detail": 3,
+      "notes": "One pickup truck with a loaded cargo bed drives on a dirt road, with a wooden fence, a tree, rolling hills, rocks and grass."
+    },
+    {
+      "detail": 3,
+      "notes": "One dump truck with its bed tipped up pours a large pile of gravel, with a hill, a striped barricade and one traffic cone."
+    },
+    {
+      "detail": 2,
+      "notes": "One fire truck with a ladder in front of a fire station building, with two trees, a curved road and a bush."
+    },
+    {
+      "detail": 2,
+      "notes": "One box delivery truck on a curved road, with two houses, a tree, a fence and flowers."
+    },
+    {
+      "detail": 2,
+      "notes": "One smiling tow truck pulls one small car with a worried face, on a road with trees, hills, clouds and flowers."
+    },
+    {
+      "detail": 2,
+      "notes": "One cement mixer truck at a building site with a crane and an unfinished building frame, two traffic cones, a stack of bags on a pallet and a pile of dirt."
+    },
+    {
+      "detail": 3,
+      "notes": "One logging truck carrying a load of logs on a forest road, with many pine trees, rocks and grass."
+    },
+    {
+      "detail": 3,
+      "notes": "One dump truck with a snow plow blade pushes snow along a curved road, with several pine trees."
+    },
+    {
+      "detail": 2,
+      "notes": "One vintage pickup truck with pumpkins in the bed in front of a barn with a silo, with a fence, a tree, two baskets of pumpkins and one more pumpkin."
+    },
+    {
+      "detail": 2,
+      "notes": "Three trucks (a dump truck, a utility truck with a lift arm and a cement mixer) are stacked in the frame in front of a large garage building."
+    }
+  ],
+  "valentines-day-coloring-pages": [
+    {
+      "detail": 3,
+      "notes": "Two bears, one with a bow, hold one heart together, surrounded by several envelopes, flowers, bows and small hearts that fill the page."
+    },
+    {
+      "detail": 1,
+      "notes": "Two bears, one in a dress with a hair bow and one in a sweater, hold one heart between them on an empty background."
+    },
+    {
+      "detail": 3,
+      "notes": "One heart-shaped wreath made of many roses, flowers and leaves, with ribbons and a bow, and an empty heart in the center."
+    },
+    {
+      "detail": 2,
+      "notes": "Two puppies, one peeking over the top of a heart-covered mailbox and one sitting beside it holding a heart, with hearts and grass."
+    },
+    {
+      "detail": 2,
+      "notes": "Two small birds sit close together on a flowering branch, with blossoms, leaves and several small hearts."
+    },
+    {
+      "detail": 2,
+      "notes": "Three cupcakes with frosting, several heart cookies, several strawberries and ribbons."
+    },
+    {
+      "detail": 1,
+      "notes": "One bunny holds one large bouquet of flowers with a heart-shaped bow, on an empty background."
+    },
+    {
+      "detail": 2,
+      "notes": "Five heart-shaped balloons tied together above several wrapped gift boxes, with flowers around the base."
+    },
+    {
+      "detail": 2,
+      "notes": "Two kittens wrapped in one patterned blanket with two heart-shaped pillows in front."
+    },
+    {
+      "detail": 2,
+      "notes": "One large heart-shaped frame with an empty center, surrounded by roses, leaves and decorative scrolls."
+    }
+  ],
+  "winter-coloring-pages": [
+    {
+      "detail": 1,
+      "notes": "One bear in a knit scarf waves, with one sled, a few pine trees, small bushes and snowflakes on a light snowy background."
+    },
+    {
+      "detail": 3,
+      "notes": "One snowman with a hat, scarf and mittens, with three animals (a fox, a squirrel and a rabbit), one sled, a pair of mittens, a snowy cottage and pine trees."
+    },
+    {
+      "detail": 3,
+      "notes": "One snowman with a fox and a rabbit in scarves and hats, with one sled, a pair of mittens, a snowy cottage, a fence and pine trees."
+    },
+    {
+      "detail": 3,
+      "notes": "Several animals (a bear, a fox and a small animal on one sled, with an owl, a squirrel and a fawn nearby), plus a snowman, a snowy cottage, a street lamp and trees."
+    },
+    {
+      "detail": 3,
+      "notes": "One fox, one rabbit, one squirrel on a branch and one duck on a pond, with one snowman, a stone bridge, a snowy cottage, a fence, one sled and a pair of mittens."
+    },
+    {
+      "detail": 3,
+      "notes": "One snowman, one fox, one rabbit and one fawn, with a bird on a branch, a stone bridge, a snowy cottage, one sled, a pair of mittens and many trees."
+    },
+    {
+      "detail": 3,
+      "notes": "One large snowman with a bird on its arm, one rabbit and one squirrel holding a pinecone, with one sled, a pair of mittens, a snowy cottage and pine branches."
+    },
+    {
+      "detail": 3,
+      "notes": "One snowman with a fox, a bear cub and a rabbit in hats and scarves, with one sled, a pair of mittens, a snowy cottage, a bridge and bare trees."
+    },
+    {
+      "detail": 3,
+      "notes": "One fox and one squirrel in a snowy treehouse with a ladder, an owl on a branch, one rabbit and one snowman below, a snowy cottage and one sled with a blanket."
+    },
+    {
+      "detail": 3,
+      "notes": "A snowy cottage with a stone bridge, one snowman, one rabbit, one sled with mittens, an owl on a branch and two small deer far in the background."
     }
   ]
 }

@@ -56,7 +56,7 @@ const TM_RE = new RegExp(`(^|\\W)(${TRADEMARKS.join('|')})(\\W|$)`, 'i')
 
 // ---- things the copy must never imply, from facts.md ----------------------
 const FORBIDDEN = [
-  /\bsign ?up\b(?!.{0,20}\bno\b)/i, /\bcreate an account\b/i, /\blog ?in\b/i,
+  /(?<!\b(no|nothing to|without)\s)\bsign(ing)?[ -]?up\b(?! for nothing)/i, /\bcreate an account\b/i, /\blog ?in\b/i,
   /\bsubscri(be|ption)\b/i, /\bpremium\b/i, /\bupgrade\b/i, /\bfree trial\b/i,
   /\b\d[\d,.]*\s*(k|m|million|thousand)?\+?\s*(users|downloads|customers|parents|teachers)\b/i,
   /\b(rated|ratings?|\d(\.\d)?[ -]stars?|five[ -]stars?|star rating|reviews?|testimonials?)\b/i,
@@ -163,8 +163,8 @@ function validate(slug, draft) {
   //     detail 1-3 read off each image; a sentence that calls a sheet easy
   //     while it is a 3, or dense while it is a 1, fails.
   const checked = e.sheets_checked
-  const EASY = /\b(simplest|easiest|easy|largest (open )?shapes|fewest lines|widest|young(er)? child|four-year-old|preschool|toddler|small hands|crayons|quickest)\b/i
-  const HARD = /\b(densest|most detailed|smallest spaces|finest lines|fine[- ]liners|older children|adult colorists?|takes the longest|most intricate)\b/i
+  const EASY = /\b(simplest|easiest|easy|largest (open )?shapes|fewest lines|widest (open )?(shapes|spaces)|young(er)? child|four-year-old|preschool|toddler|small hands|quickest)\b|\b(good|fine|best) (for|with) crayons\b/i
+  const HARD = /\b(densest|dense|most (small )?detail(ed)?|smallest spaces|finest lines|fine[- ]liners|older (children|colorists|hands)|adult colorists?|takes the longest|most intricate|colored pencils (work )?better|rewards? colored pencils)\b/i
   const sentences = prose.flatMap((x) => x.split(/(?<=[.!?])\s+/))
   if (checked) {
     for (const sen of sentences) {
@@ -188,14 +188,42 @@ function validate(slug, draft) {
     for (const sen of sentences) {
       for (const sh of checked) {
         if (!sen.includes(sh.name) || !sh.notes) continue
-        // Only the three words right after the name, inside the same clause:
-        // "Kittens In A Basket puts two of them" is a claim about that sheet,
-        // "Triceratops Family and Stegosaurus ... the two best known" is not.
-        const after = sen.split(sh.name).slice(1).map((t) => t.split(/[,;:.]/)[0].trim().split(/\s+/).slice(0, 3).join(' ')).join(' ')
-        // "are the two simplest" counts sheets, not what is drawn on them
-        const said = NUM.filter((n) => new RegExp(`\\b${n}\\b`, 'i').test(after) && !new RegExp(`\\b(the|these|those|both)\\s+${n}\\b`, 'i').test(after))
-        const truth = NUM.filter((n) => new RegExp(`\\b${n}\\b`, 'i').test(sh.notes))
-        if (said.length && truth.length && !said.some((n) => truth.includes(n))) {
+        // The number must be compared with the noun it counts: "Magnolia
+        // Branch With Birds shows one branch ... four small birds" is right,
+        // because "one" counts the branch. Take "<number> <noun>" pairs right
+        // after the name; if the noun is in the notes, compare with the number
+        // (or "a/an" = one) in front of it there. "two of them" has no noun,
+        // so it is compared with the first count in the notes.
+        // Other sheet names are removed first: "to Two Trucks In Garage" is a
+        // title, not a count.
+        let after = sen.split(sh.name).slice(1).map((t) => t.split(/[,;:.]/)[0].trim()).join(' ')
+        for (const other of e.sheet_subjects) if (other !== sh.name) after = after.split(other).join(' ')
+        const ALL = [...NUM, 'a', 'an']
+        const pairs = [...after.matchAll(new RegExp(`\\b(${NUM.join('|')})\\s+(of\\b|[a-z-]+)(?:\\s+([a-z-]+))?`, 'gi'))].slice(0, 2)
+          .filter((m) => !/\b(the|these|those|both)\s+$/i.test(after.slice(0, m.index)))
+        const notesL = sh.notes.toLowerCase()
+        const stem = (w) => (w || '').toLowerCase().replace(/(es|s)$/, '')
+        const bad = pairs.filter(([, n, w1, w2]) => {
+          n = n.toLowerCase()
+          // "two of them": fine as long as that number is a count in the notes
+          // "two of them", "seats four on a blanket", "a family of four beside": no noun
+          // follows, so the number only has to be a count in the notes
+          if (n === 'one' && /^of$/i.test(w1)) return false   // "one of the busiest"
+          if (/^(of|on|in|at|by|beside|behind|under|over|with|and|to|from|for|a|an|the|together|each|more|times)$/i.test(w1)) return !new RegExp(`\\b${n}\\b`).test(notesL)
+          // "on one sheet", "two pages": counts sheets, not what is drawn
+          if (/^(sheets?|pages?|sitting|go)$/i.test(w1)) return false
+          // "two apple trees": the whole phrase is in the notes
+          if (new RegExp(`\\b${n}\\s+${stem(w1)}`).test(notesL)) return false
+          if (w2 && new RegExp(`\\b${n}\\s+${stem(w1)}\\w*\\s+${stem(w2)}`).test(notesL)) return false
+          // otherwise compare with the count in front of the same noun
+          const noun = stem(w2 && !/^(in|on|at|by|of|with|and|to|from|for)$/i.test(w2) ? w2 : w1)
+          const m = notesL.match(new RegExp(`\\b(${ALL.join('|')})\\s+(?:[a-z-]+\\s+){0,2}${noun}`))
+          if (!m) return false
+          const truthN = (m[1] === 'a' || m[1] === 'an') ? 'one' : m[1]
+          return truthN !== n
+        })
+        const said = bad.map((m) => m[1]); const truth = ['x']
+        if (said.length) {
           problems.push(`count does not match "${sh.name}" (notes: ${sh.notes}): "${sen.slice(0, 90)}"`)
         }
       }
@@ -225,7 +253,7 @@ function validate(slug, draft) {
   //     this page's FAQ. One "Are these ... free?" is allowed: it carries the
   //     key and a real search modifier.
   const SERVICE = /\b(paper size|what size|colou?r ink|\bink\b|classroom|teacher|\bclass\b|group|pdf builder|combine|mix (these|them)|booklet|download all|whole set|account|sign ?up|how many copies|more .{0,20}(added|designs)|bookmark|how do i print|how to print)\b/i
-  const service = (draft.faqs ?? []).filter((f) => SERVICE.test(f.q))
+  const service = (draft.faqs ?? []).filter((f) => SERVICE.test(f.q) && !/^which\b/i.test(f.q.trim()))
   for (const f of service) problems.push(`service question in the page FAQ, it lives in the shared block: "${f.q}"`)
   const freeQs = (draft.faqs ?? []).filter((f) => /\bfree\b/i.test(f.q))
   if (freeQs.length > 1) problems.push(`${freeQs.length} "free" questions, keep one`)
@@ -314,7 +342,7 @@ Hard rules, in order of importance:
 1c. No claims about what children, parents or teachers like, pick or do first. No time estimates ("20 minutes", "an hour"). We have no data for either.
 2. Never name a trademark. Not Disney, Pixar, Jurassic, LEGO, Pokemon, Crayola or any other brand, not even as a comparison. Describe generically instead.
 3. Never claim anything facts.md lists under "Never imply": no accounts, no subscriptions, no app, no user counts, no reviews, no shipping, no weekly promise.
-4. Keyword density: the template already repeats the exact key about six times outside your copy. So use the exact key 3 to 5 times TOTAL across everything you write, and lean on the variants in key_variants instead. Never force it into a sentence where it reads badly.
+4. Keyword density: the finished page runs about 900 words and the template already repeats the exact key about six times outside your copy. Use the exact key 4 to 6 times across everything you write: in gridHeading, aboutHeading and printHeading where it reads naturally, and in 3 to 5 FAQ questions. Lean on key_variants in the body. Never force it into a sentence where it reads badly.
 5. Style: a practitioner explaining to a colleague. Short sentences. Concrete. American spelling everywhere ("color", never "colour"). No em dash or en dash, use a comma or a period. No marketing words (seamless, powerful, unlock, effortless, stunning, perfect for, dive into).
 6. 6 to 8 FAQ entries, ALL about this set: which sheet has what, which suit a young child, which suit adults, what a subject looks like. Exactly one may be "Are these <key> free to print?". No other service questions: paper size, ink, classrooms, copies, the PDF builder, Download all and accounts are covered once in a shared block on every page, so repeating them here only duplicates text across the site. 3 to 5 of the questions contain the exact key. Phrase them the way a person types a search, not the way a brochure asks. Never bolt a keyword variant onto a question where it reads badly ("Is there a printable mandala coloring book pages set?" is a failure).
 6b. The intro must not restate the format (outline art, A4, US Letter): spec chips right under it already say so. Spend the intro on what is in the set.
