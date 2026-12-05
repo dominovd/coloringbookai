@@ -4,7 +4,7 @@ import { artworkNumbers } from "../lib/artwork";
 import type { Candidate } from "../lib/pagemap";
 import {
   h1 as getH1, shortAnswer, params, printTipsFor, faqs, relatedSearches, titleCase,
-  gridHeading, aboutHeading, printHeading, aboutParagraphs,
+  gridHeading, aboutHeading, printHeading, aboutParagraphs, usageNotes, hasOwnCopy,
 } from "../lib/pagecopy";
 import { adjacentCombos, pageHubs, liveMembers } from "../lib/taxonomy";
 import { sheetName } from "../data/sheetnames";
@@ -193,6 +193,12 @@ const ld = [breadcrumbLd(crumbs), faqLd(pageFaqs), imageGalleryLd(H1, url, galle
       <h2>{printHeading(page, `How to print these ${noun} pages`)}</h2>
       <div class="howto-art" aria-hidden="true"><Ph asset="misc/printer.png" ratio="4/3" /></div>
       <ul class="tips">{tips.map((t) => <li>{t}</li>)}</ul>
+      {hasOwnCopy(page) && (
+        <>
+          <h3 class="usage-h">Free to use</h3>
+          <ul class="tips">{usageNotes.map((t) => <li>{t}</li>)}</ul>
+        </>
+      )}
     </div>
   </div>
 </section>
@@ -422,4 +428,5 @@ const ld = [breadcrumbLd(crumbs), faqLd(pageFaqs), imageGalleryLd(H1, url, galle
     .adj-grid { grid-template-columns: repeat(2, 1fr); }
     .head-cta .btn { width: 100%; }
   }
+  .usage-h { font-size: 1rem; margin: 18px 0 8px; }
 </style>

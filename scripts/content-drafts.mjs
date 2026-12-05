@@ -36,6 +36,18 @@ const ENTITIES = JSON.parse(fs.readFileSync(path.join(DOCS, 'entities-pages.json
 const REFERENCE = fs.readFileSync(
   path.join(ROOT, 'src/data/pagecopy/dinosaur-coloring-pages.json'), 'utf8')
 
+// ---- sentences of pages already installed in src/data/pagecopy ------------
+const PAGECOPY = path.join(ROOT, 'src/data/pagecopy')
+const OTHER_SENTENCES = new Map()
+for (const f of fs.existsSync(PAGECOPY) ? fs.readdirSync(PAGECOPY) : []) {
+  if (!f.endsWith('.json')) continue
+  const d = JSON.parse(fs.readFileSync(path.join(PAGECOPY, f), 'utf8'))
+  const parts = [d.intro, ...(d.about ?? []), ...(d.faqs ?? []).flatMap((q) => [q.q, q.a])].filter(Boolean)
+  OTHER_SENTENCES.set(f.replace(/\.json$/, ''), new Set(parts.flatMap((x) => x.split(/(?<=[.!?])\s+/))
+    .map((x) => x.toLowerCase().replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim())
+    .filter((x) => x.split(' ').length >= 5)))
+}
+
 // ---- trademark list, read from the same source the build uses -------------
 const TRADEMARKS = (fs.readFileSync(path.join(ROOT, 'src/lib/pagemap.ts'), 'utf8')
   .split('const TRADEMARKS = [')[1].split('];')[0].match(/"([^"]+)"/g) || [])
@@ -89,7 +101,7 @@ function validate(slug, draft) {
     'a4', 'us letter', 'pdf', 'pdf builder', 'download all', 'fit to page',
     e.key.toLowerCase(), ...e.key_variants.map((v) => v.keyword.toLowerCase()),
   ])
-  const LEAD = /^(the|this|these|those|each|every|both|all|new|our|your|printing|print|download|open|pick|yes|no|none|it|they|one|two|three|four|five|six|seven|eight|nine|ten)\b/i
+  const LEAD = /^(which|what|is|are|do|does|how|can|where|the|this|these|those|each|every|both|all|new|our|your|printing|print|download|open|pick|yes|no|none|it|they|one|two|three|four|five|six|seven|eight|nine|ten)\b/i
   for (const run of text.matchAll(/\b[A-Z][a-z]+(?:[ -](?:[A-Z][a-z]+|and|or|plus|the|of|in|on|with|by|among|a))*\b/g)) {
     for (const part of run[0].split(/\s+(?:and|or|plus)\s+/)) {
       const cand = part.trim().replace(/\s+(the|of|in|on|with|by|among|a|and|or|plus)$/i, '')
@@ -209,6 +221,24 @@ function validate(slug, draft) {
   const br = text.match(/\b(colour\w*|favourite\w*|grey|centre\w*|organis\w*|realis\w*)\b/i)
   if (br) problems.push(`British spelling: "${br[0]}"`)
 
+  // 3f. service questions belong to the shared "Free to use" block, not to
+  //     this page's FAQ. One "Are these ... free?" is allowed: it carries the
+  //     key and a real search modifier.
+  const SERVICE = /\b(paper size|what size|colou?r ink|\bink\b|classroom|teacher|\bclass\b|group|pdf builder|combine|mix (these|them)|booklet|download all|whole set|account|sign ?up|how many copies|more .{0,20}(added|designs)|bookmark|how do i print|how to print)\b/i
+  const service = (draft.faqs ?? []).filter((f) => SERVICE.test(f.q))
+  for (const f of service) problems.push(`service question in the page FAQ, it lives in the shared block: "${f.q}"`)
+  const freeQs = (draft.faqs ?? []).filter((f) => /\bfree\b/i.test(f.q))
+  if (freeQs.length > 1) problems.push(`${freeQs.length} "free" questions, keep one`)
+
+  // 3g. sentences already used on another page. The first pilot shared
+  //     sixteen sentences across six pages, all copied from the reference.
+  const norm = (x) => x.toLowerCase().replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim()
+  const own = new Set(sentences.map(norm).filter((x) => x.split(' ').length >= 5))
+  for (const [other, osents] of OTHER_SENTENCES) {
+    if (other === slug) continue
+    for (const x of own) if (osents.has(x)) problems.push(`sentence already on ${other}: "${x.slice(0, 80)}"`)
+  }
+
   // 4. style
   if (/[—–]/.test(text)) problems.push('em dash or en dash present')
   const mk = text.match(MARKETING)
@@ -228,7 +258,7 @@ function validate(slug, draft) {
 
   // 6. FAQ shape
   const n = (draft.faqs ?? []).length
-  if (n && (n < 8 || n > 12)) warn.push(`${n} FAQ entries, rules ask for 8-10`)
+  if (n && (n < 6 || n > 10)) warn.push(`${n} FAQ entries, rules ask for 6-8`)
   const faqKey = (draft.faqs ?? []).filter((f) => f.q.toLowerCase().includes(key)).length
   if (n && faqKey < 3) warn.push(`${faqKey} FAQ questions carry the key, rules ask for 3-5`)
 
@@ -286,7 +316,9 @@ Hard rules, in order of importance:
 3. Never claim anything facts.md lists under "Never imply": no accounts, no subscriptions, no app, no user counts, no reviews, no shipping, no weekly promise.
 4. Keyword density: the template already repeats the exact key about six times outside your copy. So use the exact key 3 to 5 times TOTAL across everything you write, and lean on the variants in key_variants instead. Never force it into a sentence where it reads badly.
 5. Style: a practitioner explaining to a colleague. Short sentences. Concrete. American spelling everywhere ("color", never "colour"). No em dash or en dash, use a comma or a period. No marketing words (seamless, powerful, unlock, effortless, stunning, perfect for, dive into).
-6. 8 to 10 FAQ entries. 3 to 5 of the questions contain the exact key. Phrase them the way a person types a search, not the way a brochure asks. Never bolt a keyword variant onto a question where it reads badly ("Is there a printable mandala coloring book pages set?" is a failure).
+6. 6 to 8 FAQ entries, ALL about this set: which sheet has what, which suit a young child, which suit adults, what a subject looks like. Exactly one may be "Are these <key> free to print?". No other service questions: paper size, ink, classrooms, copies, the PDF builder, Download all and accounts are covered once in a shared block on every page, so repeating them here only duplicates text across the site. 3 to 5 of the questions contain the exact key. Phrase them the way a person types a search, not the way a brochure asks. Never bolt a keyword variant onto a question where it reads badly ("Is there a printable mandala coloring book pages set?" is a failure).
+6b. The intro must not restate the format (outline art, A4, US Letter): spec chips right under it already say so. Spend the intro on what is in the set.
+6c. Do not reuse sentences from the reference page. It shows the shape, not the words.
 7. "about" is 2 to 3 paragraphs naming real sheets and saying something useful about them: which are simplest, which are densest, what a group of sheets has in common. This is the part that makes the page different from the other 46, so it carries the most weight.
 8. metaDescription under 158 characters, key near the front.
 

@@ -179,3 +179,24 @@ export function printHeading(c: Candidate, fallback: string): string {
 export function aboutParagraphs(c: Candidate): string[] {
   return overrideFor(c.slug).about ?? [];
 }
+
+// ---- Shared usage block ------------------------------------------------
+// Service facts (free, copies for a class, Download all, PDF builder) are the
+// same on every page, and they should be. The first DeepSeek pilot put them in
+// each page's FAQ, and six pages ended up sharing sixteen sentences verbatim;
+// across 47 pages that rebuilds the template duplication through the back door.
+// Rewording one fact 47 times would be spinning, which reads worse than a
+// template. So the facts are stated once, here, as a plainly shared block, and
+// a page's own FAQ (the part marked up as FAQPage) is only about its set.
+export const usageNotes: string[] = [
+  "Free to print and download. No account, no email, no payment.",
+  "Print as many copies as a class or group needs. Please do not resell or redistribute the files.",
+  "Download all gives you the whole set as one PDF. The PDF builder mixes sheets from different collections into one file.",
+  "Every drawing is original, with no licensed characters, so finished pages can go on a classroom wall or a display board.",
+];
+
+/** Pages with their own reviewed FAQ get the shared usage block; untouched
+ *  pages keep the old template FAQ, which already carries the same facts. */
+export function hasOwnCopy(c: Candidate): boolean {
+  return Boolean(overrideFor(c.slug).faqs?.length);
+}

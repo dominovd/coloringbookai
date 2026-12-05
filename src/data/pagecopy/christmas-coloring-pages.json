@@ -1,5 +1,5 @@
 {
-  "intro": "Ten printable sheets for the season, from a single reindeer to a snow globe packed with a whole village. Black outlines on white, sized for A4 and US Letter.",
+  "intro": "From a single reindeer in the pines to a snow globe that holds a whole village, with Santa, a gingerbread house and a toy train in between.",
   "metaDescription": "Christmas coloring pages: 10 free printable sheets, from Santa by the fireplace to a gingerbread house. PDF for A4 and US Letter, no sign-up.",
   "gridHeading": "All 10 Christmas coloring pages",
   "aboutHeading": "What is in this Christmas set",
@@ -12,19 +12,15 @@
   "faqs": [
     {
       "q": "Are these Christmas coloring pages free to print?",
-      "a": "Yes. Browsing, printing and PDF download all work without an account or an email address."
+      "a": "Yes. All ten print and download at no cost, from Reindeer In The Forest to Decorated Christmas Tree."
     },
     {
       "q": "How many Christmas coloring pages do I get?",
-      "a": "Ten in this set. Print them one at a time, or use Download all to get the set as a single PDF."
+      "a": "Ten: Santa, a snowman by the tree, a reindeer, a decorated tree, a gingerbread house, stockings on a mantel, a snow globe village, a toy train, children building a snowman and woodland animals singing carols."
     },
     {
       "q": "Is there a Christmas tree coloring page?",
       "a": "Yes, Decorated Christmas Tree. It is one of the densest sheets in the set, with ornaments throughout and many gifts underneath."
-    },
-    {
-      "q": "What paper size do the Christmas coloring pages use?",
-      "a": "Both A4 and US Letter. Choose your size in the printer dialog and print at 100% scale with Fit to page off."
     },
     {
       "q": "Which sheets work for a young child?",
@@ -35,17 +31,13 @@
       "a": "Snow Globe Village, Christmas Train With Gifts and Caroling Forest Animals have the smallest spaces, so they suit colored pencils and a longer sitting."
     },
     {
-      "q": "Can I print these for a classroom or a party?",
-      "a": "Yes. Print as many copies as you need. The artwork is original, so there is no licensed character on the page."
+      "q": "Is there a Santa coloring page?",
+      "a": "Yes, Santa By The Fireplace: Santa with his sack beside a fireplace, a wreath and a pile of gifts."
     },
     {
-      "q": "Do I need color ink?",
-      "a": "No. Every sheet is a black outline on white, so a black and white printer is enough."
-    },
-    {
-      "q": "Can I combine these with sheets from other sets?",
-      "a": "Yes. The PDF builder lets you tick sheets across collections and download them as one file."
+      "q": "Which Christmas sheets have a snowman?",
+      "a": "Three. Snowman By Christmas Tree and Kids Building A Snowman are built around one, and a small snowman also stands inside Snow Globe Village."
     }
   ],
-  "_note": "DeepSeek draft 2026-12-05, reviewed against every sheet. Edited: removed a reference to internal markup, moved Caroling Forest Animals from the middle group to the dense group to match the images and the draft's own FAQ."
+  "_note": "DeepSeek draft 2026-12-05, reviewed against every sheet. Edited: removed a reference to internal markup, moved Caroling Forest Animals from the middle group to the dense group to match the images and the draft's own FAQ. Service questions and the originality line moved to the shared Free to use block, 2026-12-05."
 }
