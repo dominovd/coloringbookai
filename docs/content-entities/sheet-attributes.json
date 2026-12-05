@@ -1,0 +1,255 @@
+{
+  "_about": "Visual attributes checked by looking at each sheet, 2026-12-05. detail: 1 = big shapes, light background, fine for crayons and young children; 2 = moderate; 3 = dense background or small spaces, suits colored pencils, older children and adults. The scale is site-wide, not relative to the set. notes: only facts that copy tends to get wrong (how many animals, what is actually in the frame). A sheet without an entry has not been checked yet, and copy must not make difficulty claims about it.",
+  "cat-coloring-pages": [
+    {
+      "detail": 1,
+      "notes": "one kitten, butterflies, flowers, a ball of yarn"
+    },
+    {
+      "detail": 3,
+      "notes": "cat asleep on a cushion, window with curtains, many leafy plants"
+    },
+    {
+      "detail": 2,
+      "notes": "one kitten pouncing on yarn, plant pot, wooden floor"
+    },
+    {
+      "detail": 3,
+      "notes": "two cats in a dense flower garden"
+    },
+    {
+      "detail": 2,
+      "notes": "one cat asleep on a blanket beside a book stack, plant and teacup"
+    },
+    {
+      "detail": 1,
+      "notes": "one kitten in a cardboard box, no background"
+    },
+    {
+      "detail": 3,
+      "notes": "cat at a pond with koi, lily pads, irises, stones"
+    },
+    {
+      "detail": 3,
+      "notes": "one fluffy cat among potted and hanging plants"
+    },
+    {
+      "detail": 2,
+      "notes": "three kittens in a basket with a blanket and yarn"
+    },
+    {
+      "detail": 2,
+      "notes": "one cat on a roof, moon, stars, chimneys"
+    }
+  ],
+  "christmas-coloring-pages": [
+    {
+      "detail": 2,
+      "notes": "snowman beside a decorated tree, gift boxes, snowflakes"
+    },
+    {
+      "detail": 2,
+      "notes": "Santa with a sack, fireplace, wreath, gifts"
+    },
+    {
+      "detail": 3,
+      "notes": "one tall tree packed with ornaments, many gifts below"
+    },
+    {
+      "detail": 1,
+      "notes": "one reindeer with a bell collar, sparse pine trees"
+    },
+    {
+      "detail": 2,
+      "notes": "two children building a snowman, cottage behind"
+    },
+    {
+      "detail": 2,
+      "notes": "gingerbread house covered in candy, lollipops"
+    },
+    {
+      "detail": 2,
+      "notes": "three stockings on a mantel, fire, holly, candles"
+    },
+    {
+      "detail": 3,
+      "notes": "snow globe with a whole village, church, snowman inside"
+    },
+    {
+      "detail": 3,
+      "notes": "toy train on a track around a decorated tree"
+    },
+    {
+      "detail": 3,
+      "notes": "a group of woodland animals singing from books"
+    }
+  ],
+  "halloween-coloring-pages": [
+    {
+      "detail": 1,
+      "notes": "two stacked jack-o-lanterns and one ghost, stars and bats"
+    },
+    {
+      "detail": 2,
+      "notes": "ghost carrying a pumpkin bucket, haunted house and moon behind"
+    },
+    {
+      "detail": 3,
+      "notes": "three pumpkins on a porch, railing, window, lantern, leaves"
+    },
+    {
+      "detail": 2,
+      "notes": "a girl witch stirring a cauldron, cat, potion bottles"
+    },
+    {
+      "detail": 2,
+      "notes": "one haunted house on a hill, bats, full moon"
+    },
+    {
+      "detail": 2,
+      "notes": "a cat sitting on a stack of books, candle, cauldron"
+    },
+    {
+      "detail": 3,
+      "notes": "three children trick-or-treating in costume, house behind"
+    },
+    {
+      "detail": 1,
+      "notes": "one dancing skeleton among candles, plain background"
+    },
+    {
+      "detail": 3,
+      "notes": "owl on a stone cemetery gate with ironwork, bare trees"
+    },
+    {
+      "detail": 3,
+      "notes": "party table of treats, cupcakes, bunting, ghosts"
+    }
+  ],
+  "mandala-coloring-pages": [
+    {
+      "detail": 3,
+      "notes": "classic floral mandala, many small petals"
+    },
+    {
+      "detail": 3,
+      "notes": "mandala set in a mountain landscape with a river and flowers"
+    },
+    {
+      "detail": 3,
+      "notes": "two peacocks facing each other inside the mandala"
+    },
+    {
+      "detail": 3,
+      "notes": "koi fish worked into the rings"
+    },
+    {
+      "detail": 3,
+      "notes": "mandala on a wall inside a furnished room"
+    },
+    {
+      "detail": 3,
+      "notes": "leaf mandala with crescent moons around the edge"
+    },
+    {
+      "detail": 3,
+      "notes": "mandala framed by large flowers and leaves"
+    },
+    {
+      "detail": 2,
+      "notes": "bold lotus petals, the largest shapes in the set"
+    },
+    {
+      "detail": 3,
+      "notes": "a kitten and a bird in a window at the center of the mandala"
+    },
+    {
+      "detail": 3,
+      "notes": "flower mandala with a border of leaves"
+    }
+  ],
+  "unicorn-coloring-pages": [
+    {
+      "detail": 1,
+      "notes": "one standing unicorn under a rainbow, clouds and stars, the simplest sheet"
+    },
+    {
+      "detail": 3,
+      "notes": "unicorn in front of a waterfall, rainbow, dense plants"
+    },
+    {
+      "detail": 1,
+      "notes": "one winged unicorn in flight among clouds and stars"
+    },
+    {
+      "detail": 2,
+      "notes": "unicorn lying in a flower meadow, rainbow behind"
+    },
+    {
+      "detail": 2,
+      "notes": "two unicorns, a crystal castle behind them"
+    },
+    {
+      "detail": 3,
+      "notes": "unicorn drinking at a pond with its reflection, trees, lanterns"
+    },
+    {
+      "detail": 3,
+      "notes": "unicorn with a flower crown, butterflies, flowers all around"
+    },
+    {
+      "detail": 1,
+      "notes": "one unicorn leaping over a crescent moon, stars"
+    },
+    {
+      "detail": 2,
+      "notes": "one young unicorn among oversized flowers. There is no second, adult unicorn."
+    },
+    {
+      "detail": 2,
+      "notes": "unicorn in decorated harness with a crown and flag"
+    }
+  ],
+  "dinosaur-coloring-pages": [
+    {
+      "detail": 1,
+      "notes": "one cartoon brontosaurus, a few plants and rocks, the simplest sheet"
+    },
+    {
+      "detail": 3,
+      "notes": "T-Rex with textured skin, erupting volcano, dense ferns"
+    },
+    {
+      "detail": 3,
+      "notes": "three triceratops, two adults and a baby, palms, volcano, flying reptiles"
+    },
+    {
+      "detail": 2,
+      "notes": "one brachiosaurus stretching up to a tree, palms"
+    },
+    {
+      "detail": 2,
+      "notes": "one stegosaurus on rocks, cliffs behind"
+    },
+    {
+      "detail": 2,
+      "notes": "baby dinosaur breaking out of an egg, leaves and rocks around it"
+    },
+    {
+      "detail": 2,
+      "notes": "one pterodactyl in open sky over sea cliffs"
+    },
+    {
+      "detail": 3,
+      "notes": "one ankylosaurus with heavily textured armor, ferns, rocks"
+    },
+    {
+      "detail": 3,
+      "notes": "two raptors in dense jungle"
+    },
+    {
+      "detail": 3,
+      "notes": "four dinosaurs of different species drinking at water"
+    }
+  ]
+}

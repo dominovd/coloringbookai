@@ -10,7 +10,10 @@
     "astro": "astro",
     "composites": "node scripts/make-composites.mjs",
     "audit": "node scripts/audit-pages.mjs",
-    "previews": "node scripts/make-worksheet-previews.mjs"
+    "previews": "node scripts/make-worksheet-previews.mjs",
+    "drafts": "node scripts/content-drafts.mjs",
+    "measure": "node scripts/measure-copy.mjs",
+    "entities": "node scripts/gen-entities.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "3.2.1",

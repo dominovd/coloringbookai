@@ -1,6 +1,7 @@
 import { buildPages, type Candidate } from "./pagemap";
 import { publishedPages } from "./taxonomy";
 import { pageHref } from "./urls";
+import { overrideFor } from "./pageoverrides";
 
 const SMALL = new Set(["for", "and", "the", "of", "to", "a", "in", "on", "with"]);
 export function titleCase(s: string): string {
@@ -71,6 +72,8 @@ export function metaTitle(c: Candidate): string {
 }
 
 export function metaDescription(c: Candidate): string {
+  const own = overrideFor(c.slug).metaDescription;
+  if (own) return own;
   const lead = intros[c.slug] ?? `Explore original ${c.keyword} with clear outlines and varied levels of detail.`;
   const full = `${titleCase(c.keyword)}: ${lead} Free PDF for A4 and US Letter.`;
   if (full.length <= 158) return full;
@@ -79,7 +82,7 @@ export function metaDescription(c: Candidate): string {
 }
 
 export function shortAnswer(c: Candidate): string {
-  return intros[c.slug] ?? `Explore original ${c.keyword} with clear outlines and a difficulty level suited to ${c.ages.toLowerCase()}.`;
+  return overrideFor(c.slug).intro ?? intros[c.slug] ?? `Explore original ${c.keyword} with clear outlines and a difficulty level suited to ${c.ages.toLowerCase()}.`;
 }
 
 export interface ParamRow { label: string; value: string; }
@@ -95,6 +98,12 @@ export function params(c: Candidate): ParamRow[] {
     { label: "Print setting", value: "Black and white, 100% scale" },
     { label: "Suggested tools", value: tools },
   ];
+}
+
+/** Shared print advice. A page may replace it, but it is reference text and
+ *  is not required to be unique: see keyword-rules.md, last table. */
+export function printTipsFor(c: Candidate): string[] {
+  return overrideFor(c.slug).printTips ?? printTips;
 }
 
 export const printTips: string[] = [
@@ -128,6 +137,8 @@ function subjectTip(c: Candidate): { q: string; a: string } {
 }
 
 export function faqs(c: Candidate): { q: string; a: string }[] {
+  const own = overrideFor(c.slug).faqs;
+  if (own && own.length) return own;
   return [
     subjectTip(c),
     { q: "How do I print a page?", a: "Open the design you want, choose Print, then select A4 or US Letter and 100% scale in the printer dialog." },
@@ -149,4 +160,22 @@ export function relatedSearches(c: Candidate, limit = 10): { text: string; href:
     text: x.keyword,
     href: live.has(x.slug) ? pageHref(x.slug) : null,
   }));
+}
+
+// ---- Optional per-page blocks (src/data/pagecopy/<slug>.json) ----------
+// These have no template fallback: a page without an override simply does not
+// render the block, so adding copy is additive and never breaks a page.
+
+export function gridHeading(c: Candidate, fallback: string): string {
+  return overrideFor(c.slug).gridHeading ?? fallback;
+}
+export function aboutHeading(c: Candidate, fallback: string): string {
+  return overrideFor(c.slug).aboutHeading ?? fallback;
+}
+export function printHeading(c: Candidate, fallback: string): string {
+  return overrideFor(c.slug).printHeading ?? fallback;
+}
+/** Extra prose about the actual sheets. Empty array when the page has none. */
+export function aboutParagraphs(c: Candidate): string[] {
+  return overrideFor(c.slug).about ?? [];
 }

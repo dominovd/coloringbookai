@@ -551,7 +551,7 @@ export const SHEET_NAMES: Record<string, string[]> = {
     "Unicorn By Forest Pond",
     "Unicorn With Flower Crown",
     "Unicorn Leaping Over Moon",
-    "Unicorn Foal With Mother",
+    "Baby Unicorn Among Giant Flowers",
     "Royal Unicorn With Flag",
   ],
   "valentines-day-coloring-pages": [

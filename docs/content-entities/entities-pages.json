@@ -1,0 +1,2245 @@
+{
+  "adult-coloring-pages": {
+    "url": "/adult-coloring-pages/",
+    "key": "adult coloring pages to print",
+    "key_variants": [
+      {
+        "keyword": "printable grown up coloring pages",
+        "volume": 6600
+      },
+      {
+        "keyword": "adult coloring pages free printables",
+        "volume": 4400
+      },
+      {
+        "keyword": "free printable coloring pages for adults",
+        "volume": 4400
+      },
+      {
+        "keyword": "color by number pages to print",
+        "volume": 3600
+      },
+      {
+        "keyword": "easter pages to print and color",
+        "volume": 3600
+      }
+    ],
+    "volume": 2900,
+    "kd": 32,
+    "ai_overview": false,
+    "axis": "audience-adults",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Cozy Window Reading Nook",
+      "Elegant Living Room Staircase",
+      "Botanical Conservatory Interior",
+      "Courtyard Fountain Cafe",
+      "Woodland Cottage With Mushrooms",
+      "Cozy Sewing Room",
+      "Seahorses And Coral Reef",
+      "Teapot And Teacups",
+      "Rooftop Garden Patio",
+      "Butterflies Among Flowers"
+    ],
+    "artwork_slug": "adult-coloring-pages-to-print"
+  },
+  "animal-coloring-pages": {
+    "url": "/animal-coloring-pages/",
+    "key": "animal coloring pages",
+    "key_variants": [
+      {
+        "keyword": "cute animal coloring pages",
+        "volume": 5400
+      },
+      {
+        "keyword": "animals coloring pages",
+        "volume": 4400
+      },
+      {
+        "keyword": "coloring page of ocean animals",
+        "volume": 3600
+      },
+      {
+        "keyword": "sea animals coloring pages",
+        "volume": 3600
+      },
+      {
+        "keyword": "cute animals coloring pages",
+        "volume": 2400
+      }
+    ],
+    "volume": 14800,
+    "kd": 21,
+    "ai_overview": false,
+    "axis": "animals",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Fawn With Forest Friends",
+      "Otter On A Rock",
+      "Otters Playing In Water",
+      "Platypus Swimming Underwater",
+      "Curious Quokka By Cactus",
+      "Platypus By The Waterfall",
+      "Frog On A Leaf",
+      "Quokka Family",
+      "Giraffe Drinking Water",
+      "Cuttlefish On Seafloor"
+    ],
+    "artwork_slug": "animal-coloring-pages"
+  },
+  "anime-coloring-pages": {
+    "url": "/anime-coloring-pages/",
+    "key": "anime coloring pages",
+    "key_variants": [
+      {
+        "keyword": "anime girl coloring pages",
+        "volume": 2900
+      },
+      {
+        "keyword": "cute anime coloring pages",
+        "volume": 720
+      }
+    ],
+    "volume": 9900,
+    "kd": 18,
+    "ai_overview": false,
+    "axis": "other",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Girl Under Cherry Blossoms",
+      "Traveler On A Cliff",
+      "Girl Reading Under Tree",
+      "Little Witch Gardening",
+      "Boy Playing Guitar Rooftop",
+      "Girls At Lantern Market",
+      "Spaceship Cockpit Pilot",
+      "Forest Elf With Deer",
+      "Boy Inventor With Robot",
+      "Girl Playing Volleyball"
+    ],
+    "artwork_slug": "anime-coloring-pages"
+  },
+  "axolotl-coloring-page": {
+    "url": "/axolotl-coloring-page/",
+    "key": "axolotl coloring page",
+    "key_variants": [
+      {
+        "keyword": "cute axolotl coloring pages",
+        "volume": 880
+      }
+    ],
+    "volume": 9900,
+    "kd": 19,
+    "ai_overview": false,
+    "axis": "animals",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Swimming Axolotl With Bubbles",
+      "Axolotl Among Seaweed",
+      "Axolotl Birthday Party",
+      "Axolotls In Crystal Cave",
+      "Axolotl On Lily Pad",
+      "Axolotl Playing With Fish",
+      "Axolotl Building Sandcastle",
+      "Sleeping Axolotl In Shell",
+      "Axolotl Chef Cooking",
+      "Axolotls With Pool Floats"
+    ],
+    "artwork_slug": "axolotl-coloring-page"
+  },
+  "bird-coloring-pages": {
+    "url": "/bird-coloring-pages/",
+    "key": "bird coloring pages",
+    "key_variants": [
+      {
+        "keyword": "coloring page of a hummingbird",
+        "volume": 1600
+      },
+      {
+        "keyword": "coloring pages birds",
+        "volume": 1300
+      },
+      {
+        "keyword": "bird coloring book pages",
+        "volume": 880
+      },
+      {
+        "keyword": "angry birds coloring pages",
+        "volume": 720
+      },
+      {
+        "keyword": "coloring pages of hummingbirds",
+        "volume": 590
+      }
+    ],
+    "volume": 4400,
+    "kd": 17,
+    "ai_overview": false,
+    "axis": "animals",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Bird With Butterflies",
+      "Bird Beside Its Nest",
+      "Hummingbirds And Flowers",
+      "Owl On A Branch",
+      "Peacock With Open Feathers",
+      "Pair Of Parrots",
+      "Kingfisher By The Pond",
+      "Duck With Ducklings",
+      "Woodpecker On Pine Tree",
+      "Birds At Feeder"
+    ],
+    "artwork_slug": "bird-coloring-pages"
+  },
+  "car-coloring-pages": {
+    "url": "/car-coloring-pages/",
+    "key": "car coloring pages",
+    "key_variants": [
+      {
+        "keyword": "cars coloring pages",
+        "volume": 6600
+      },
+      {
+        "keyword": "race car coloring page",
+        "volume": 4400
+      },
+      {
+        "keyword": "cartoon coloring pages",
+        "volume": 2900
+      },
+      {
+        "keyword": "care bear coloring pages",
+        "volume": 1900
+      },
+      {
+        "keyword": "police car coloring page",
+        "volume": 1900
+      }
+    ],
+    "volume": 9900,
+    "kd": 26,
+    "ai_overview": false,
+    "axis": "vehicles",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Sports Car Mountain Drive",
+      "Compact Car On Street",
+      "Classic Convertible By Beach",
+      "Electric Car Charging Station",
+      "Rally Car Mountain Road",
+      "SUV Packed For Camping",
+      "Race Car On Track",
+      "Vintage Car At Diner",
+      "Off-Road Buggy In Desert",
+      "Cars In A Showroom"
+    ],
+    "artwork_slug": "car-coloring-pages"
+  },
+  "cat-coloring-pages": {
+    "url": "/cat-coloring-pages/",
+    "key": "cat coloring pages",
+    "key_variants": [
+      {
+        "keyword": "cute cat coloring pages",
+        "volume": 3600
+      },
+      {
+        "keyword": "cattle coloring pages",
+        "volume": 2900
+      },
+      {
+        "keyword": "cats coloring pages",
+        "volume": 2400
+      },
+      {
+        "keyword": "coloring page cozy cats free printable",
+        "volume": 1900
+      },
+      {
+        "keyword": "cat and dog coloring pages",
+        "volume": 1600
+      }
+    ],
+    "volume": 18100,
+    "kd": 19,
+    "ai_overview": false,
+    "axis": "animals",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Kitten With Butterflies",
+      "Cat Sleeping On Windowsill",
+      "Kitten Playing With Yarn",
+      "Cats In Flower Garden",
+      "Sleeping Cat By Books",
+      "Kitten In A Box",
+      "Cat Watching Pond Fish",
+      "Fluffy Cat Among Plants",
+      "Kittens In A Basket",
+      "Cat On Night Rooftop"
+    ],
+    "sheets_checked": [
+      {
+        "name": "Kitten With Butterflies",
+        "detail": 1,
+        "notes": "one kitten, butterflies, flowers, a ball of yarn"
+      },
+      {
+        "name": "Cat Sleeping On Windowsill",
+        "detail": 3,
+        "notes": "cat asleep on a cushion, window with curtains, many leafy plants"
+      },
+      {
+        "name": "Kitten Playing With Yarn",
+        "detail": 2,
+        "notes": "one kitten pouncing on yarn, plant pot, wooden floor"
+      },
+      {
+        "name": "Cats In Flower Garden",
+        "detail": 3,
+        "notes": "two cats in a dense flower garden"
+      },
+      {
+        "name": "Sleeping Cat By Books",
+        "detail": 2,
+        "notes": "one cat asleep on a blanket beside a book stack, plant and teacup"
+      },
+      {
+        "name": "Kitten In A Box",
+        "detail": 1,
+        "notes": "one kitten in a cardboard box, no background"
+      },
+      {
+        "name": "Cat Watching Pond Fish",
+        "detail": 3,
+        "notes": "cat at a pond with koi, lily pads, irises, stones"
+      },
+      {
+        "name": "Fluffy Cat Among Plants",
+        "detail": 3,
+        "notes": "one fluffy cat among potted and hanging plants"
+      },
+      {
+        "name": "Kittens In A Basket",
+        "detail": 2,
+        "notes": "three kittens in a basket with a blanket and yarn"
+      },
+      {
+        "name": "Cat On Night Rooftop",
+        "detail": 2,
+        "notes": "one cat on a roof, moon, stars, chimneys"
+      }
+    ],
+    "artwork_slug": "cat-coloring-pages"
+  },
+  "christmas-coloring-pages": {
+    "url": "/christmas-coloring-pages/",
+    "key": "christmas coloring pages",
+    "key_variants": [
+      {
+        "keyword": "christmas tree coloring page",
+        "volume": 6600
+      },
+      {
+        "keyword": "cute christmas coloring pages",
+        "volume": 6600
+      },
+      {
+        "keyword": "merry christmas coloring pages",
+        "volume": 2400
+      },
+      {
+        "keyword": "nightmare before christmas coloring pages",
+        "volume": 2400
+      },
+      {
+        "keyword": "christmas coloring pages for adults",
+        "volume": 1900
+      }
+    ],
+    "volume": 60500,
+    "kd": 33,
+    "ai_overview": false,
+    "axis": "season-holiday",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Snowman By Christmas Tree",
+      "Santa By The Fireplace",
+      "Decorated Christmas Tree",
+      "Reindeer In The Forest",
+      "Kids Building A Snowman",
+      "Gingerbread House",
+      "Stockings On The Mantel",
+      "Snow Globe Village",
+      "Christmas Train With Gifts",
+      "Caroling Forest Animals"
+    ],
+    "sheets_checked": [
+      {
+        "name": "Snowman By Christmas Tree",
+        "detail": 2,
+        "notes": "snowman beside a decorated tree, gift boxes, snowflakes"
+      },
+      {
+        "name": "Santa By The Fireplace",
+        "detail": 2,
+        "notes": "Santa with a sack, fireplace, wreath, gifts"
+      },
+      {
+        "name": "Decorated Christmas Tree",
+        "detail": 3,
+        "notes": "one tall tree packed with ornaments, many gifts below"
+      },
+      {
+        "name": "Reindeer In The Forest",
+        "detail": 1,
+        "notes": "one reindeer with a bell collar, sparse pine trees"
+      },
+      {
+        "name": "Kids Building A Snowman",
+        "detail": 2,
+        "notes": "two children building a snowman, cottage behind"
+      },
+      {
+        "name": "Gingerbread House",
+        "detail": 2,
+        "notes": "gingerbread house covered in candy, lollipops"
+      },
+      {
+        "name": "Stockings On The Mantel",
+        "detail": 2,
+        "notes": "three stockings on a mantel, fire, holly, candles"
+      },
+      {
+        "name": "Snow Globe Village",
+        "detail": 3,
+        "notes": "snow globe with a whole village, church, snowman inside"
+      },
+      {
+        "name": "Christmas Train With Gifts",
+        "detail": 3,
+        "notes": "toy train on a track around a decorated tree"
+      },
+      {
+        "name": "Caroling Forest Animals",
+        "detail": 3,
+        "notes": "a group of woodland animals singing from books"
+      }
+    ],
+    "artwork_slug": "christmas-coloring-pages"
+  },
+  "christmas-coloring-pages-for-adults": {
+    "url": "/christmas-coloring-pages-for-adults/",
+    "key": "christmas coloring pages for adults",
+    "key_variants": [
+      {
+        "keyword": "free printable coloring pages for adults",
+        "volume": 4400
+      },
+      {
+        "keyword": "flower coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "halloween coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "stress relief coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "cute coloring pages for adults",
+        "volume": 1900
+      }
+    ],
+    "volume": 1900,
+    "kd": 16,
+    "ai_overview": false,
+    "axis": "audience-adults",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Lantern And Poinsettia Wreath",
+      "Christmas Tree With Gifts",
+      "Fireplace With Stockings",
+      "Bow And Bells Wreath",
+      "Snowy Christmas Village",
+      "Gingerbread House",
+      "Sleigh With Forest Animals",
+      "Festive Holiday Table Setting",
+      "Christmas Ornaments Collage",
+      "Decorated Christmas Doorway"
+    ],
+    "artwork_slug": "christmas-coloring-pages-for-adults"
+  },
+  "coloring-pages-for-teens": {
+    "url": "/coloring-pages-for-teens/",
+    "key": "coloring pages for teens",
+    "key_variants": [
+      {
+        "keyword": "cute coloring pages for teens",
+        "volume": 1300
+      }
+    ],
+    "volume": 12100,
+    "kd": 18,
+    "ai_overview": false,
+    "axis": "audience-adults",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Sneakers And Headphones",
+      "Cozy Study Desk",
+      "Skateboarding In The Park",
+      "Sneaker Collection",
+      "Girl Reading By Window",
+      "Art Studio Easel",
+      "Friends Picnic Under Tree",
+      "Garden Gazebo Bridge",
+      "Cozy Bedroom Corner",
+      "Photographer In The Mountains"
+    ],
+    "artwork_slug": "coloring-pages-for-teens"
+  },
+  "cute-coloring-pages": {
+    "url": "/cute-coloring-pages/",
+    "key": "cute coloring pages",
+    "key_variants": [
+      {
+        "keyword": "cute christmas coloring pages",
+        "volume": 6600
+      },
+      {
+        "keyword": "cute animal coloring pages",
+        "volume": 5400
+      },
+      {
+        "keyword": "cute halloween coloring pages",
+        "volume": 4400
+      },
+      {
+        "keyword": "cute cat coloring pages",
+        "volume": 3600
+      },
+      {
+        "keyword": "cute coloring pages for girls",
+        "volume": 3600
+      }
+    ],
+    "volume": 33100,
+    "kd": 35,
+    "ai_overview": false,
+    "axis": "style-cute",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Smiling Cupcake",
+      "Puppy And Kitten Picnic",
+      "Watering Can Cloud",
+      "Bear Family Baking Cookies",
+      "Sleeping Bear On Moon",
+      "Teapot Tea Party With Bunnies",
+      "Bunny Riding Bicycle",
+      "Cat Reading In Armchair",
+      "Fruit Stand Characters",
+      "Woodland Campfire Animals"
+    ],
+    "artwork_slug": "cute-coloring-pages"
+  },
+  "cute-coloring-pages-for-adults": {
+    "url": "/cute-coloring-pages-for-adults/",
+    "key": "cute coloring pages for adults",
+    "key_variants": [
+      {
+        "keyword": "free printable coloring pages for adults",
+        "volume": 4400
+      },
+      {
+        "keyword": "flower coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "halloween coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "stress relief coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "christmas coloring pages for adults",
+        "volume": 1900
+      }
+    ],
+    "volume": 1900,
+    "kd": 27,
+    "ai_overview": false,
+    "axis": "audience-adults",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Bunny And Hedgehog Tea Party",
+      "Cat Napping On Armchair",
+      "Cat At Bakery Window",
+      "Fox Family Mushroom Tea Party",
+      "Greenhouse With Potted Plants",
+      "Owl Reading With Books",
+      "Cottage Garden Path",
+      "Kitchen Shelf Kitchenware",
+      "Fox Pair In Flowers",
+      "Mouse Sewing At Table"
+    ],
+    "artwork_slug": "cute-coloring-pages-for-adults"
+  },
+  "cute-coloring-pages-for-teens": {
+    "url": "/cute-coloring-pages-for-teens/",
+    "key": "cute coloring pages for teens",
+    "key_variants": [
+      {
+        "keyword": "coloring pages for teens",
+        "volume": 12100
+      }
+    ],
+    "volume": 1300,
+    "kd": 32,
+    "ai_overview": false,
+    "axis": "audience-adults",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Teen Desk With Cat",
+      "Cozy Bedroom With Plants",
+      "Boy Skateboarding In Park",
+      "Study Desk With Laptop",
+      "Friends Taking Photos Outdoors",
+      "Music Corner With Guitar",
+      "Girl Reading By Rainy Window",
+      "Camping With Woodland Animals",
+      "Sneakers And Backpack Pattern",
+      "Girl Watering Plants In City"
+    ],
+    "artwork_slug": "cute-coloring-pages-for-teens"
+  },
+  "cute-kawaii-coloring-pages": {
+    "url": "/cute-kawaii-coloring-pages/",
+    "key": "cute kawaii coloring pages",
+    "key_variants": [
+      {
+        "keyword": "kawaii coloring pages",
+        "volume": 8100
+      },
+      {
+        "keyword": "kawaii cat coloring pages",
+        "volume": 720
+      }
+    ],
+    "volume": 1000,
+    "kd": 20,
+    "ai_overview": false,
+    "axis": "style-cute",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Milkshake And Cupcake Treats",
+      "Kawaii Fruit Friends",
+      "Sleeping Cat On Moon",
+      "Kawaii Bubble Tea Drinks",
+      "Frog Under Mushroom In Rain",
+      "Breakfast Food Friends",
+      "Cloud Watering Flowers",
+      "Baking Bear In Kitchen",
+      "Space Planet And Rocket",
+      "School Supplies Friends"
+    ],
+    "artwork_slug": "cute-kawaii-coloring-pages"
+  },
+  "detailed-coloring-pages": {
+    "url": "/detailed-coloring-pages/",
+    "key": "detailed coloring pages",
+    "key_variants": [],
+    "volume": 1600,
+    "kd": 30,
+    "ai_overview": false,
+    "axis": "style-detailed",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Owl Among Flowers",
+      "Spiral Staircase Library",
+      "Greenhouse Plant Room",
+      "Fairytale Treehouse Village",
+      "Sea Turtle Coral Reef",
+      "Mountain Cabin",
+      "Bakery Shop Interior",
+      "Antique Observatory Telescope",
+      "Rose Garden Archway",
+      "Harbor Lighthouse Dock"
+    ],
+    "artwork_slug": "detailed-coloring-pages"
+  },
+  "dinosaur-coloring-pages": {
+    "url": "/dinosaur-coloring-pages/",
+    "key": "dinosaur coloring pages",
+    "key_variants": [
+      {
+        "keyword": "print dinosaur coloring pages",
+        "volume": 2900
+      },
+      {
+        "keyword": "cute dinosaur coloring pages",
+        "volume": 1600
+      },
+      {
+        "keyword": "dinosaurs coloring page",
+        "volume": 1600
+      },
+      {
+        "keyword": "dinosaur coloring pages triceratops",
+        "volume": 1000
+      },
+      {
+        "keyword": "coloring pages of cute dinosaurs",
+        "volume": 880
+      }
+    ],
+    "volume": 22200,
+    "kd": 28,
+    "ai_overview": false,
+    "axis": "animals",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Friendly Brontosaurus",
+      "T-Rex By Volcano",
+      "Triceratops Family",
+      "Brachiosaurus Reaching Treetop",
+      "Stegosaurus On Rocky Ground",
+      "Hatching Baby Dinosaur",
+      "Pterodactyl Over Cliffs",
+      "Ankylosaurus Among Ferns",
+      "Raptors In The Jungle",
+      "Dinosaurs At The Watering Hole"
+    ],
+    "sheets_checked": [
+      {
+        "name": "Friendly Brontosaurus",
+        "detail": 1,
+        "notes": "one cartoon brontosaurus, a few plants and rocks, the simplest sheet"
+      },
+      {
+        "name": "T-Rex By Volcano",
+        "detail": 3,
+        "notes": "T-Rex with textured skin, erupting volcano, dense ferns"
+      },
+      {
+        "name": "Triceratops Family",
+        "detail": 3,
+        "notes": "three triceratops, two adults and a baby, palms, volcano, flying reptiles"
+      },
+      {
+        "name": "Brachiosaurus Reaching Treetop",
+        "detail": 2,
+        "notes": "one brachiosaurus stretching up to a tree, palms"
+      },
+      {
+        "name": "Stegosaurus On Rocky Ground",
+        "detail": 2,
+        "notes": "one stegosaurus on rocks, cliffs behind"
+      },
+      {
+        "name": "Hatching Baby Dinosaur",
+        "detail": 2,
+        "notes": "baby dinosaur breaking out of an egg, leaves and rocks around it"
+      },
+      {
+        "name": "Pterodactyl Over Cliffs",
+        "detail": 2,
+        "notes": "one pterodactyl in open sky over sea cliffs"
+      },
+      {
+        "name": "Ankylosaurus Among Ferns",
+        "detail": 3,
+        "notes": "one ankylosaurus with heavily textured armor, ferns, rocks"
+      },
+      {
+        "name": "Raptors In The Jungle",
+        "detail": 3,
+        "notes": "two raptors in dense jungle"
+      },
+      {
+        "name": "Dinosaurs At The Watering Hole",
+        "detail": 3,
+        "notes": "four dinosaurs of different species drinking at water"
+      }
+    ],
+    "artwork_slug": "dinosaur-coloring-pages"
+  },
+  "dog-coloring-pages": {
+    "url": "/dog-coloring-pages/",
+    "key": "dog coloring pages",
+    "key_variants": [
+      {
+        "keyword": "dog man coloring pages",
+        "volume": 3600
+      },
+      {
+        "keyword": "dog coloring book pages",
+        "volume": 2400
+      },
+      {
+        "keyword": "puppy dog coloring pages",
+        "volume": 2400
+      },
+      {
+        "keyword": "cute dog coloring pages",
+        "volume": 1900
+      },
+      {
+        "keyword": "dogman coloring pages",
+        "volume": 1900
+      }
+    ],
+    "volume": 12100,
+    "kd": 28,
+    "ai_overview": false,
+    "axis": "animals",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Puppy With Ball And Bone",
+      "Puppy Playing With Ball",
+      "Dachshund In Flower Garden",
+      "Puppy In Basket",
+      "Puppy Running In Meadow",
+      "Dog Playing With Frisbee",
+      "Puppies Playing Tug Of War",
+      "Dog Sleeping By Fireplace",
+      "Hiking Dog With Backpack",
+      "Puppies Playing In Yard"
+    ],
+    "artwork_slug": "dog-coloring-pages"
+  },
+  "dragon-coloring-pages": {
+    "url": "/dragon-coloring-pages/",
+    "key": "dragon coloring pages",
+    "key_variants": [
+      {
+        "keyword": "how to train your dragon coloring pages",
+        "volume": 3600
+      },
+      {
+        "keyword": "how to train your dragon coloring book pages",
+        "volume": 1900
+      },
+      {
+        "keyword": "dragon z coloring pages",
+        "volume": 1600
+      },
+      {
+        "keyword": "print dragon coloring pages",
+        "volume": 1600
+      },
+      {
+        "keyword": "cute dragon coloring pages",
+        "volume": 1300
+      }
+    ],
+    "volume": 14800,
+    "kd": 19,
+    "ai_overview": false,
+    "axis": "animals",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Baby Dragon By Castle",
+      "Dragon Flying Over Mountains",
+      "Dragon Guarding Crystal Cave",
+      "Dragon Resting Near Castle",
+      "Dragon Breathing Fire",
+      "Dragons Flying Over Castle",
+      "Dragon By The Waterfall",
+      "Dragon Among Giant Mushrooms",
+      "Dragon Sleeping On Treasure",
+      "Dragon And Knight At Campfire"
+    ],
+    "artwork_slug": "dragon-coloring-pages"
+  },
+  "easter-coloring-pages": {
+    "url": "/easter-coloring-pages/",
+    "key": "easter coloring pages",
+    "key_variants": [
+      {
+        "keyword": "easter egg coloring pages",
+        "volume": 4400
+      },
+      {
+        "keyword": "free easter coloring book pages",
+        "volume": 4400
+      },
+      {
+        "keyword": "easter bunny coloring book pages",
+        "volume": 3600
+      },
+      {
+        "keyword": "easter pages to print and color",
+        "volume": 3600
+      },
+      {
+        "keyword": "easter rabbit coloring pages",
+        "volume": 3600
+      }
+    ],
+    "volume": 18100,
+    "kd": 33,
+    "ai_overview": false,
+    "axis": "season-holiday",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Bunny Sitting By Basket",
+      "Bunny Walking With Basket",
+      "Three Hatching Chicks",
+      "Basket Of Easter Eggs",
+      "Kids On Easter Egg Hunt",
+      "Bunny Painting Easter Eggs",
+      "Easter Basket With Ribbon",
+      "Bunnies At Garden Gate",
+      "Easter Egg Wreath",
+      "Bunny Family Easter Picnic"
+    ],
+    "artwork_slug": "easter-coloring-pages"
+  },
+  "easy-coloring-pages-for-adults": {
+    "url": "/easy-coloring-pages-for-adults/",
+    "key": "easy coloring pages for adults",
+    "key_variants": [
+      {
+        "keyword": "free printable coloring pages for adults",
+        "volume": 4400
+      },
+      {
+        "keyword": "flower coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "halloween coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "stress relief coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "christmas coloring pages for adults",
+        "volume": 1900
+      }
+    ],
+    "volume": 1900,
+    "kd": 16,
+    "ai_overview": false,
+    "axis": "audience-adults",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Magnolia Flower Wreath",
+      "Rose Bouquet In Vase",
+      "Tea And Candle Still Life",
+      "Lighthouse By The Sea",
+      "Butterfly On Flowers",
+      "Cozy Armchair And Lamp",
+      "Mountain Cabin By River",
+      "Seashells On The Beach",
+      "Floral Heart Design",
+      "Garden Archway Path"
+    ],
+    "artwork_slug": "easy-coloring-pages-for-adults"
+  },
+  "fall-coloring-pages": {
+    "url": "/fall-coloring-pages/",
+    "key": "fall coloring pages",
+    "key_variants": [
+      {
+        "keyword": "cute fall coloring pages",
+        "volume": 2400
+      },
+      {
+        "keyword": "fall coloring pages for adults",
+        "volume": 1900
+      },
+      {
+        "keyword": "fall coloring pages for kids",
+        "volume": 1900
+      },
+      {
+        "keyword": "adult fall coloring pages",
+        "volume": 1000
+      },
+      {
+        "keyword": "children's fall coloring pages",
+        "volume": 1000
+      }
+    ],
+    "volume": 18100,
+    "kd": 25,
+    "ai_overview": false,
+    "axis": "season-holiday",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Fox With Pumpkins And Mushrooms",
+      "Animals In Harvest Cart",
+      "Squirrel And Hedgehog With Pumpkins",
+      "Raccoons Riding In Wheelbarrow",
+      "Animals Gathering Autumn Harvest",
+      "Owl And Deer In Autumn",
+      "Fox Reading In Pumpkin House",
+      "Wheelbarrow Of Pumpkins In Forest",
+      "Squirrels Sharing Autumn Pie",
+      "Scarecrow On Autumn Farm"
+    ],
+    "artwork_slug": "fall-coloring-pages"
+  },
+  "fall-coloring-pages-for-kids": {
+    "url": "/fall-coloring-pages-for-kids/",
+    "key": "fall coloring pages for kids",
+    "key_variants": [
+      {
+        "keyword": "thanksgiving coloring pages for kids",
+        "volume": 1900
+      },
+      {
+        "keyword": "summer coloring pages for kids",
+        "volume": 1600
+      },
+      {
+        "keyword": "easter coloring pages for kids",
+        "volume": 1300
+      },
+      {
+        "keyword": "flower coloring pages for kids",
+        "volume": 1300
+      },
+      {
+        "keyword": "halloween coloring pages for kids",
+        "volume": 1000
+      }
+    ],
+    "volume": 1900,
+    "kd": 17,
+    "ai_overview": false,
+    "axis": "audience-kids",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Hedgehog With Apple And Pumpkin",
+      "Kids Jumping In Leaves",
+      "Squirrel With Acorns And Pumpkin",
+      "Scarecrow In Pumpkin Patch",
+      "Boy Picking Apples",
+      "Animals In Leaf Wagon",
+      "Rain Boots And Umbrella",
+      "Hedgehog Holding Autumn Leaf",
+      "Autumn Picnic Basket",
+      "Owl On Branch With Pumpkins"
+    ],
+    "artwork_slug": "fall-coloring-pages-for-kids"
+  },
+  "flower-coloring-pages": {
+    "url": "/flower-coloring-pages/",
+    "key": "flower coloring pages",
+    "key_variants": [
+      {
+        "keyword": "flowers coloring pages",
+        "volume": 6600
+      },
+      {
+        "keyword": "adult coloring book pages flowers",
+        "volume": 2900
+      },
+      {
+        "keyword": "adult coloring pages of flowers",
+        "volume": 2900
+      },
+      {
+        "keyword": "flower coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "sunflower coloring pages",
+        "volume": 1900
+      }
+    ],
+    "volume": 22200,
+    "kd": 34,
+    "ai_overview": false,
+    "axis": "nature-flowers",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Flower Bouquet In Vase",
+      "Sunflowers In Vase",
+      "Rose Archway With Butterflies",
+      "Tulips And Watering Can",
+      "Garden Bench With Flowers",
+      "Peony Flower Wreath",
+      "Lilies By The Pond",
+      "Flower Box In Window",
+      "Poppy Field",
+      "Dahlias And Lavender"
+    ],
+    "artwork_slug": "flower-coloring-pages"
+  },
+  "flower-coloring-pages-for-adults": {
+    "url": "/flower-coloring-pages-for-adults/",
+    "key": "flower coloring pages for adults",
+    "key_variants": [
+      {
+        "keyword": "free printable coloring pages for adults",
+        "volume": 4400
+      },
+      {
+        "keyword": "halloween coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "stress relief coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "christmas coloring pages for adults",
+        "volume": 1900
+      },
+      {
+        "keyword": "cute coloring pages for adults",
+        "volume": 1900
+      }
+    ],
+    "volume": 2900,
+    "kd": 27,
+    "ai_overview": false,
+    "axis": "audience-adults",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Tied Flower Bouquet",
+      "Rose And Peony Bouquet",
+      "Sunflowers And Poppies",
+      "Lilies And Irises",
+      "Flower Covered Archway",
+      "Magnolia Branch With Birds",
+      "Dahlias And Chrysanthemums",
+      "Hibiscus And Tropical Leaves",
+      "Round Wildflower Arrangement",
+      "Cottage Garden Path"
+    ],
+    "artwork_slug": "flower-coloring-pages-for-adults"
+  },
+  "food-coloring-pages": {
+    "url": "/food-coloring-pages/",
+    "key": "food coloring pages",
+    "key_variants": [
+      {
+        "keyword": "cute food coloring pages",
+        "volume": 1600
+      }
+    ],
+    "volume": 6600,
+    "kd": 16,
+    "ai_overview": false,
+    "axis": "food",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Dessert Display Stand",
+      "Pancake Breakfast Spread",
+      "Taco Fiesta Platter",
+      "Bakery Shelf Display",
+      "Picnic Basket Spread",
+      "Spaghetti Dinner Bowl",
+      "Fresh Vegetable Harvest",
+      "Assorted Dessert Table",
+      "Vegetable Soup Pot",
+      "Tropical Fruit Basket"
+    ],
+    "artwork_slug": "food-coloring-pages"
+  },
+  "halloween-coloring-pages": {
+    "url": "/halloween-coloring-pages/",
+    "key": "halloween coloring pages",
+    "key_variants": [
+      {
+        "keyword": "cute halloween coloring pages",
+        "volume": 4400
+      },
+      {
+        "keyword": "halloween coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "scary halloween coloring pages",
+        "volume": 1900
+      },
+      {
+        "keyword": "spooky halloween coloring pages",
+        "volume": 1900
+      },
+      {
+        "keyword": "free print halloween coloring pages",
+        "volume": 1600
+      }
+    ],
+    "volume": 27100,
+    "kd": 29,
+    "ai_overview": false,
+    "axis": "season-holiday",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Pumpkin Stack And Ghost",
+      "Trick Or Treat Ghost",
+      "Pumpkin Porch Display",
+      "Little Witch Brewing",
+      "Haunted House Night",
+      "Cat On Spellbooks",
+      "Trick Or Treat Kids",
+      "Dancing Skeleton Candles",
+      "Owl On Cemetery Gate",
+      "Halloween Treats Table"
+    ],
+    "sheets_checked": [
+      {
+        "name": "Pumpkin Stack And Ghost",
+        "detail": 1,
+        "notes": "two stacked jack-o-lanterns and one ghost, stars and bats"
+      },
+      {
+        "name": "Trick Or Treat Ghost",
+        "detail": 2,
+        "notes": "ghost carrying a pumpkin bucket, haunted house and moon behind"
+      },
+      {
+        "name": "Pumpkin Porch Display",
+        "detail": 3,
+        "notes": "three pumpkins on a porch, railing, window, lantern, leaves"
+      },
+      {
+        "name": "Little Witch Brewing",
+        "detail": 2,
+        "notes": "a girl witch stirring a cauldron, cat, potion bottles"
+      },
+      {
+        "name": "Haunted House Night",
+        "detail": 2,
+        "notes": "one haunted house on a hill, bats, full moon"
+      },
+      {
+        "name": "Cat On Spellbooks",
+        "detail": 2,
+        "notes": "a cat sitting on a stack of books, candle, cauldron"
+      },
+      {
+        "name": "Trick Or Treat Kids",
+        "detail": 3,
+        "notes": "three children trick-or-treating in costume, house behind"
+      },
+      {
+        "name": "Dancing Skeleton Candles",
+        "detail": 1,
+        "notes": "one dancing skeleton among candles, plain background"
+      },
+      {
+        "name": "Owl On Cemetery Gate",
+        "detail": 3,
+        "notes": "owl on a stone cemetery gate with ironwork, bare trees"
+      },
+      {
+        "name": "Halloween Treats Table",
+        "detail": 3,
+        "notes": "party table of treats, cupcakes, bunting, ghosts"
+      }
+    ],
+    "artwork_slug": "halloween-coloring-pages"
+  },
+  "halloween-coloring-pages-for-adults": {
+    "url": "/halloween-coloring-pages-for-adults/",
+    "key": "halloween coloring pages for adults",
+    "key_variants": [
+      {
+        "keyword": "free printable coloring pages for adults",
+        "volume": 4400
+      },
+      {
+        "keyword": "flower coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "stress relief coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "christmas coloring pages for adults",
+        "volume": 1900
+      },
+      {
+        "keyword": "cute coloring pages for adults",
+        "volume": 1900
+      }
+    ],
+    "volume": 2900,
+    "kd": 20,
+    "ai_overview": false,
+    "axis": "audience-adults",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Geometric Knot Pattern",
+      "Haunted Gothic Castle",
+      "Witch's Potion Shelf",
+      "Carved Pumpkin Lantern",
+      "Gothic Library Interior",
+      "Gothic Cemetery Gate",
+      "Witch's Cottage Kitchen",
+      "Ornate Black Cat",
+      "Autumn Greenhouse Scene",
+      "Masquerade Masks Display"
+    ],
+    "artwork_slug": "halloween-coloring-pages-for-adults"
+  },
+  "horse-coloring-pages": {
+    "url": "/horse-coloring-pages/",
+    "key": "horse coloring pages",
+    "key_variants": [
+      {
+        "keyword": "horses coloring pages",
+        "volume": 1300
+      },
+      {
+        "keyword": "coloring pages of seahorses",
+        "volume": 1000
+      },
+      {
+        "keyword": "seahorse coloring page",
+        "volume": 1000
+      },
+      {
+        "keyword": "horse coloring pages to print",
+        "volume": 880
+      },
+      {
+        "keyword": "real horse coloring pages",
+        "volume": 720
+      }
+    ],
+    "volume": 9900,
+    "kd": 27,
+    "ai_overview": false,
+    "axis": "animals",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Horse In Pasture Meadow",
+      "Horse In Wildflower Field",
+      "Pony Under Apple Tree",
+      "Mare And Foal At Barn",
+      "Horse Galloping On Beach",
+      "Horse Among Mountain Pines",
+      "Horse With Flower Garland",
+      "Horses Drinking At Stream",
+      "Pony At Stable Door",
+      "Horse In Garden Clearing"
+    ],
+    "artwork_slug": "horse-coloring-pages"
+  },
+  "kawaii-coloring-pages": {
+    "url": "/kawaii-coloring-pages/",
+    "key": "kawaii coloring pages",
+    "key_variants": [
+      {
+        "keyword": "cute kawaii coloring pages",
+        "volume": 1000
+      },
+      {
+        "keyword": "kawaii cat coloring pages",
+        "volume": 720
+      }
+    ],
+    "volume": 8100,
+    "kd": 16,
+    "ai_overview": false,
+    "axis": "style-cute",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Kawaii Boba And Donut",
+      "Kawaii Strawberry Flowers",
+      "Kawaii Sleepy Moon",
+      "Kawaii Bubble Tea",
+      "Kawaii Mushroom Family",
+      "Kawaii Toast Toaster",
+      "Kawaii Cloud Watering Flowers",
+      "Kawaii Kitten In Teacup",
+      "Kawaii Saturn Planet",
+      "Kawaii Dessert Trio"
+    ],
+    "artwork_slug": "kawaii-coloring-pages"
+  },
+  "mandala-coloring-pages": {
+    "url": "/mandala-coloring-pages/",
+    "key": "mandala coloring pages",
+    "key_variants": [
+      {
+        "keyword": "mandala coloring pages for adults",
+        "volume": 1600
+      },
+      {
+        "keyword": "mandala art coloring pages",
+        "volume": 1300
+      },
+      {
+        "keyword": "mandala coloring book pages",
+        "volume": 1300
+      },
+      {
+        "keyword": "easy mandala coloring pages",
+        "volume": 1000
+      },
+      {
+        "keyword": "mandalas coloring pages",
+        "volume": 880
+      }
+    ],
+    "volume": 18100,
+    "kd": 21,
+    "ai_overview": false,
+    "axis": "mandala-patterns",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Classic Flower Mandala",
+      "Mandala Mountain Landscape",
+      "Peacock Pair Mandala",
+      "Koi Fish Mandala",
+      "Cozy Room Mandala Scene",
+      "Moon And Leaf Mandala",
+      "Floral Wreath Mandala",
+      "Layered Lotus Mandala",
+      "Cat In Window Mandala",
+      "Leaf Bordered Flower Mandala"
+    ],
+    "sheets_checked": [
+      {
+        "name": "Classic Flower Mandala",
+        "detail": 3,
+        "notes": "classic floral mandala, many small petals"
+      },
+      {
+        "name": "Mandala Mountain Landscape",
+        "detail": 3,
+        "notes": "mandala set in a mountain landscape with a river and flowers"
+      },
+      {
+        "name": "Peacock Pair Mandala",
+        "detail": 3,
+        "notes": "two peacocks facing each other inside the mandala"
+      },
+      {
+        "name": "Koi Fish Mandala",
+        "detail": 3,
+        "notes": "koi fish worked into the rings"
+      },
+      {
+        "name": "Cozy Room Mandala Scene",
+        "detail": 3,
+        "notes": "mandala on a wall inside a furnished room"
+      },
+      {
+        "name": "Moon And Leaf Mandala",
+        "detail": 3,
+        "notes": "leaf mandala with crescent moons around the edge"
+      },
+      {
+        "name": "Floral Wreath Mandala",
+        "detail": 3,
+        "notes": "mandala framed by large flowers and leaves"
+      },
+      {
+        "name": "Layered Lotus Mandala",
+        "detail": 2,
+        "notes": "bold lotus petals, the largest shapes in the set"
+      },
+      {
+        "name": "Cat In Window Mandala",
+        "detail": 3,
+        "notes": "a kitten and a bird in a window at the center of the mandala"
+      },
+      {
+        "name": "Leaf Bordered Flower Mandala",
+        "detail": 3,
+        "notes": "flower mandala with a border of leaves"
+      }
+    ],
+    "artwork_slug": "mandala-coloring-pages"
+  },
+  "mandala-coloring-pages-for-adults": {
+    "url": "/mandala-coloring-pages-for-adults/",
+    "key": "mandala coloring pages for adults",
+    "key_variants": [
+      {
+        "keyword": "free printable coloring pages for adults",
+        "volume": 4400
+      },
+      {
+        "keyword": "flower coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "halloween coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "stress relief coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "christmas coloring pages for adults",
+        "volume": 1900
+      }
+    ],
+    "volume": 1600,
+    "kd": 20,
+    "ai_overview": false,
+    "axis": "audience-adults",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Layered Petal Mandala",
+      "Leafy Flower Mandala",
+      "Geometric Flower Mandala",
+      "Rose And Fern Mandala",
+      "Celestial Orbit Mandala",
+      "Seashell Pattern Mandala",
+      "Acorn And Oak Mandala",
+      "Peacock Feather Mandala",
+      "Snowflake Crystal Mandala",
+      "Celtic Knot Mandala"
+    ],
+    "artwork_slug": "mandala-coloring-pages-for-adults"
+  },
+  "mermaid-coloring-pages": {
+    "url": "/mermaid-coloring-pages/",
+    "key": "mermaid coloring pages",
+    "key_variants": [
+      {
+        "keyword": "ariel mermaid coloring pages",
+        "volume": 3600
+      },
+      {
+        "keyword": "little mermaid coloring pages",
+        "volume": 2400
+      },
+      {
+        "keyword": "ariel little mermaid coloring pages",
+        "volume": 1900
+      },
+      {
+        "keyword": "mermaid coloring pages print",
+        "volume": 880
+      },
+      {
+        "keyword": "cute mermaid coloring pages",
+        "volume": 590
+      }
+    ],
+    "volume": 12100,
+    "kd": 24,
+    "ai_overview": false,
+    "axis": "ocean-sea",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Mermaid On Ocean Rock",
+      "Mermaid On Coral Reef",
+      "Mermaid With Sea Turtle",
+      "Mermaid With Treasure Chest",
+      "Two Mermaids Swimming",
+      "Mermaid Near Sea Castle",
+      "Mermaid Playing Harp",
+      "Mermaid With Pearl Shell",
+      "Mermaid Gathering Pearls",
+      "Mermaid Reaching For Moon"
+    ],
+    "artwork_slug": "mermaid-coloring-pages"
+  },
+  "monster-truck-coloring-pages": {
+    "url": "/monster-truck-coloring-pages/",
+    "key": "monster truck coloring pages",
+    "key_variants": [
+      {
+        "keyword": "truck coloring pages",
+        "volume": 5400
+      },
+      {
+        "keyword": "fire truck coloring page",
+        "volume": 4400
+      },
+      {
+        "keyword": "monster jam trucks coloring pages",
+        "volume": 3600
+      },
+      {
+        "keyword": "monster trucks coloring pages",
+        "volume": 2900
+      },
+      {
+        "keyword": "garbage truck coloring page",
+        "volume": 1900
+      }
+    ],
+    "volume": 9900,
+    "kd": 13,
+    "ai_overview": false,
+    "axis": "vehicles",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Truck Jumping Dirt Mound",
+      "Truck On Tire Pile",
+      "Truck Jumping Off Ramp",
+      "Two Trucks In Garage",
+      "Spiky Truck In Mud",
+      "Truck In Desert",
+      "Truck At Carnival",
+      "Shark Face Truck On Bridge",
+      "Truck Under Stadium Lights",
+      "Truck With Trophy"
+    ],
+    "artwork_slug": "monster-truck-coloring-pages"
+  },
+  "ocean-coloring-pages": {
+    "url": "/ocean-coloring-pages/",
+    "key": "ocean coloring pages",
+    "key_variants": [
+      {
+        "keyword": "coloring page of ocean animals",
+        "volume": 3600
+      },
+      {
+        "keyword": "ocean animal coloring pages",
+        "volume": 1300
+      },
+      {
+        "keyword": "coloring pages ocean creatures",
+        "volume": 880
+      },
+      {
+        "keyword": "ocean coloring book pages",
+        "volume": 590
+      }
+    ],
+    "volume": 2900,
+    "kd": 14,
+    "ai_overview": false,
+    "axis": "ocean-sea",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Sea Turtle Duo",
+      "Turtles Over Coral Reef",
+      "Dolphin Jumping By Sailboat",
+      "Octopus Among Seaweed",
+      "Whale Family Swimming",
+      "Seal On A Rock",
+      "Starfish And Crabs",
+      "Stingray Swimming",
+      "Lighthouse On The Cliff",
+      "Seahorses And Fish"
+    ],
+    "artwork_slug": "ocean-coloring-pages"
+  },
+  "princess-coloring-pages": {
+    "url": "/princess-coloring-pages/",
+    "key": "princess coloring pages",
+    "key_variants": [
+      {
+        "keyword": "princess ariel coloring pages",
+        "volume": 3600
+      },
+      {
+        "keyword": "princess peach coloring page",
+        "volume": 3600
+      },
+      {
+        "keyword": "printing princess coloring pages",
+        "volume": 3600
+      },
+      {
+        "keyword": "princess daisy wedding dress coloring page",
+        "volume": 2400
+      },
+      {
+        "keyword": "princess jasmine coloring pages",
+        "volume": 2400
+      }
+    ],
+    "volume": 22200,
+    "kd": 30,
+    "ai_overview": false,
+    "axis": "other",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Princess By The Castle",
+      "Princess Reading By Window",
+      "Princess In Rose Garden",
+      "Princess In Horse Carriage",
+      "Princesses At Tea Party",
+      "Princess In Enchanted Forest",
+      "Princess With Baby Dragon",
+      "Princess Dancing Under Stars",
+      "Princess In The Library",
+      "Princess With Peacocks"
+    ],
+    "artwork_slug": "princess-coloring-pages"
+  },
+  "rainbow-coloring-page": {
+    "url": "/rainbow-coloring-page/",
+    "key": "rainbow coloring page",
+    "key_variants": [
+      {
+        "keyword": "rainbow friends coloring pages",
+        "volume": 2900
+      },
+      {
+        "keyword": "rainbow high coloring pages",
+        "volume": 1300
+      },
+      {
+        "keyword": "unicorn rainbow coloring pages",
+        "volume": 1300
+      },
+      {
+        "keyword": "rainbow fish coloring page",
+        "volume": 1000
+      },
+      {
+        "keyword": "rainbow dash coloring page",
+        "volume": 880
+      }
+    ],
+    "volume": 12100,
+    "kd": 27,
+    "ai_overview": false,
+    "axis": "other",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Rainbow Over Flower Field",
+      "Rainbow Over River",
+      "Rainbow And Sunflowers",
+      "Rainbow And Treasure Chest",
+      "Smiling Rainbow Over Village",
+      "Rainbow Over Sailboat",
+      "Rainbow Over Castle",
+      "Rainbow With Forest Animals",
+      "Rainbow With Umbrellas",
+      "Rainbow With Hearts And Flowers"
+    ],
+    "artwork_slug": "rainbow-coloring-page"
+  },
+  "space-coloring-pages": {
+    "url": "/space-coloring-pages/",
+    "key": "space coloring pages",
+    "key_variants": [
+      {
+        "keyword": "coloring pages of spaceships",
+        "volume": 1900
+      },
+      {
+        "keyword": "spaceship coloring page",
+        "volume": 1900
+      },
+      {
+        "keyword": "spacecraft coloring pages",
+        "volume": 1600
+      },
+      {
+        "keyword": "outer space coloring pages",
+        "volume": 1000
+      },
+      {
+        "keyword": "space ship coloring page",
+        "volume": 1000
+      }
+    ],
+    "volume": 4400,
+    "kd": 28,
+    "ai_overview": false,
+    "axis": "other",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Astronaut Waving By Rocket",
+      "Astronaut Near Space Station",
+      "Rocket Launching Into Space",
+      "Rover On The Moon",
+      "Solar System Orbits",
+      "Astronaut Collecting Moon Rocks",
+      "Mountain Space Observatory",
+      "Space Shuttle And Satellites",
+      "Astronauts In Space Garden",
+      "Robot On Alien Planet"
+    ],
+    "artwork_slug": "space-coloring-pages"
+  },
+  "spring-coloring-pages": {
+    "url": "/spring-coloring-pages/",
+    "key": "spring coloring pages",
+    "key_variants": [
+      {
+        "keyword": "free springtime coloring pages",
+        "volume": 3600
+      },
+      {
+        "keyword": "free springtime spanish coloring page",
+        "volume": 1900
+      },
+      {
+        "keyword": "spring time coloring pages",
+        "volume": 1300
+      },
+      {
+        "keyword": "cute spring coloring pages",
+        "volume": 1000
+      },
+      {
+        "keyword": "spring break coloring pages",
+        "volume": 720
+      }
+    ],
+    "volume": 22200,
+    "kd": 19,
+    "ai_overview": false,
+    "axis": "season-holiday",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Bunny In Flower Garden",
+      "Ducklings Walking In Rain",
+      "Butterflies Over Flowers",
+      "Girl Planting Seeds",
+      "Bird At Its Nest",
+      "Umbrella And Rain Boots",
+      "Bunny With Daffodils",
+      "Family Picnic Under Tree",
+      "Wheelbarrow Of Flowers",
+      "Cottage Garden With Bees"
+    ],
+    "artwork_slug": "spring-coloring-pages"
+  },
+  "stress-relief-coloring-pages": {
+    "url": "/stress-relief-coloring-pages/",
+    "key": "stress relief coloring pages",
+    "key_variants": [
+      {
+        "keyword": "stress relief coloring pages for adults",
+        "volume": 2900
+      },
+      {
+        "keyword": "adult stress relief coloring pages",
+        "volume": 1600
+      }
+    ],
+    "volume": 590,
+    "kd": 26,
+    "ai_overview": false,
+    "axis": "other",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Lotus Flower Mandala",
+      "Water Lily Pond",
+      "Cozy Reading Nook",
+      "Forest Path With Mushrooms",
+      "Garden Fountain",
+      "Underwater Shell Pattern",
+      "Teapot And Cups",
+      "Mountain Lake Reflection",
+      "Floral Leaf Mandala",
+      "Potted Plant Shelf"
+    ],
+    "artwork_slug": "stress-relief-coloring-pages"
+  },
+  "summer-coloring-pages": {
+    "url": "/summer-coloring-pages/",
+    "key": "summer coloring pages",
+    "key_variants": [
+      {
+        "keyword": "summertime coloring pages",
+        "volume": 2400
+      },
+      {
+        "keyword": "summer fun coloring pages",
+        "volume": 1900
+      },
+      {
+        "keyword": "summer coloring pages for kids",
+        "volume": 1600
+      },
+      {
+        "keyword": "cute summer coloring pages",
+        "volume": 1300
+      },
+      {
+        "keyword": "simple summer coloring pages",
+        "volume": 880
+      }
+    ],
+    "volume": 18100,
+    "kd": 27,
+    "ai_overview": false,
+    "axis": "season-holiday",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Sandcastle By The Sea",
+      "Girl With Ice Cream Picnic",
+      "Children Sharing Ice Cream",
+      "Family Flying A Kite",
+      "Beach Ice Cream Cart",
+      "Beach Picnic With Sandcastle",
+      "Dog With Picnic Basket",
+      "Family Picnic Under Umbrella",
+      "Family Eating Ice Cream",
+      "Children Building A Sandcastle"
+    ],
+    "artwork_slug": "summer-coloring-pages"
+  },
+  "summer-coloring-pages-for-kids": {
+    "url": "/summer-coloring-pages-for-kids/",
+    "key": "summer coloring pages for kids",
+    "key_variants": [
+      {
+        "keyword": "fall coloring pages for kids",
+        "volume": 1900
+      },
+      {
+        "keyword": "thanksgiving coloring pages for kids",
+        "volume": 1900
+      },
+      {
+        "keyword": "easter coloring pages for kids",
+        "volume": 1300
+      },
+      {
+        "keyword": "flower coloring pages for kids",
+        "volume": 1300
+      },
+      {
+        "keyword": "halloween coloring pages for kids",
+        "volume": 1000
+      }
+    ],
+    "volume": 1600,
+    "kd": 24,
+    "ai_overview": false,
+    "axis": "audience-kids",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Sandcastle On The Beach",
+      "Kids Building Sandcastle",
+      "Dolphin By Sailboat",
+      "Picnic Basket Of Fruit",
+      "Boy Riding Bicycle",
+      "Animals Camping By Fire",
+      "Ice Cream Cart",
+      "Boy Watering Sunflowers",
+      "Puppy In Pool",
+      "Lighthouse And Sailboat"
+    ],
+    "artwork_slug": "summer-coloring-pages-for-kids"
+  },
+  "thanksgiving-coloring-pages": {
+    "url": "/thanksgiving-coloring-pages/",
+    "key": "thanksgiving coloring pages",
+    "key_variants": [
+      {
+        "keyword": "thanksgiving day coloring pages",
+        "volume": 5400
+      },
+      {
+        "keyword": "thanksgiving coloring pages for kids",
+        "volume": 1900
+      },
+      {
+        "keyword": "cute thanksgiving coloring pages",
+        "volume": 1000
+      },
+      {
+        "keyword": "happy thanksgiving coloring pages",
+        "volume": 1000
+      },
+      {
+        "keyword": "thanksgiving turkey coloring page",
+        "volume": 720
+      }
+    ],
+    "volume": 14800,
+    "kd": 21,
+    "ai_overview": false,
+    "axis": "season-holiday",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Turkey With Vegetable Basket",
+      "Turkey With Corn Basket",
+      "Thanksgiving Table With Pies",
+      "Cornucopia With Harvest Produce",
+      "Forest Animals Autumn Gathering",
+      "Baking Pumpkin Pie",
+      "Decorated Autumn Porch",
+      "Kids Raking Autumn Leaves",
+      "Turkey Among Sunflowers",
+      "Harvest Wreath With Pumpkins"
+    ],
+    "artwork_slug": "thanksgiving-coloring-pages"
+  },
+  "thanksgiving-coloring-pages-for-kids": {
+    "url": "/thanksgiving-coloring-pages-for-kids/",
+    "key": "thanksgiving coloring pages for kids",
+    "key_variants": [
+      {
+        "keyword": "fall coloring pages for kids",
+        "volume": 1900
+      },
+      {
+        "keyword": "summer coloring pages for kids",
+        "volume": 1600
+      },
+      {
+        "keyword": "easter coloring pages for kids",
+        "volume": 1300
+      },
+      {
+        "keyword": "flower coloring pages for kids",
+        "volume": 1300
+      },
+      {
+        "keyword": "halloween coloring pages for kids",
+        "volume": 1000
+      }
+    ],
+    "volume": 1900,
+    "kd": 27,
+    "ai_overview": false,
+    "axis": "audience-kids",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Turkey With Harvest Basket",
+      "Turkey With Apple Basket",
+      "Forest Animals Autumn Picnic",
+      "Girl Setting Thanksgiving Table",
+      "Cornucopia With Harvest Fruits",
+      "Autumn Porch With Cat",
+      "Kids Harvesting Vegetables",
+      "Baking A Pumpkin Pie",
+      "Turkey In The Garden",
+      "Autumn Harvest Wreath"
+    ],
+    "artwork_slug": "thanksgiving-coloring-pages-for-kids"
+  },
+  "truck-coloring-pages": {
+    "url": "/truck-coloring-pages/",
+    "key": "truck coloring pages",
+    "key_variants": [
+      {
+        "keyword": "monster truck coloring pages",
+        "volume": 9900
+      },
+      {
+        "keyword": "fire truck coloring page",
+        "volume": 4400
+      },
+      {
+        "keyword": "monster jam trucks coloring pages",
+        "volume": 3600
+      },
+      {
+        "keyword": "monster trucks coloring pages",
+        "volume": 2900
+      },
+      {
+        "keyword": "garbage truck coloring page",
+        "volume": 1900
+      }
+    ],
+    "volume": 5400,
+    "kd": 25,
+    "ai_overview": false,
+    "axis": "vehicles",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Pickup Truck On Road",
+      "Dump Truck Unloading Gravel",
+      "Fire Truck At Station",
+      "Delivery Truck In Neighborhood",
+      "Tow Truck Towing Car",
+      "Cement Mixer At Construction Site",
+      "Logging Truck With Timber",
+      "Snow Plow Clearing Road",
+      "Pickup Truck At Barn",
+      "Group Of Construction Trucks"
+    ],
+    "artwork_slug": "truck-coloring-pages"
+  },
+  "unicorn-coloring-pages": {
+    "url": "/unicorn-coloring-pages/",
+    "key": "unicorn coloring pages",
+    "key_variants": [
+      {
+        "keyword": "baby unicorn coloring pages",
+        "volume": 1600
+      },
+      {
+        "keyword": "cute unicorn coloring pages",
+        "volume": 1300
+      },
+      {
+        "keyword": "unicorn rainbow coloring pages",
+        "volume": 1300
+      },
+      {
+        "keyword": "coloring pages of unicorns",
+        "volume": 1000
+      },
+      {
+        "keyword": "unicorn coloring pages to print",
+        "volume": 1000
+      }
+    ],
+    "volume": 27100,
+    "kd": 18,
+    "ai_overview": false,
+    "axis": "animals",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Unicorn Under A Rainbow",
+      "Unicorn By Waterfall",
+      "Flying Winged Unicorn",
+      "Unicorn Resting In Flowers",
+      "Unicorns Near Crystal Castle",
+      "Unicorn By Forest Pond",
+      "Unicorn With Flower Crown",
+      "Unicorn Leaping Over Moon",
+      "Baby Unicorn Among Giant Flowers",
+      "Royal Unicorn With Flag"
+    ],
+    "sheets_checked": [
+      {
+        "name": "Unicorn Under A Rainbow",
+        "detail": 1,
+        "notes": "one standing unicorn under a rainbow, clouds and stars, the simplest sheet"
+      },
+      {
+        "name": "Unicorn By Waterfall",
+        "detail": 3,
+        "notes": "unicorn in front of a waterfall, rainbow, dense plants"
+      },
+      {
+        "name": "Flying Winged Unicorn",
+        "detail": 1,
+        "notes": "one winged unicorn in flight among clouds and stars"
+      },
+      {
+        "name": "Unicorn Resting In Flowers",
+        "detail": 2,
+        "notes": "unicorn lying in a flower meadow, rainbow behind"
+      },
+      {
+        "name": "Unicorns Near Crystal Castle",
+        "detail": 2,
+        "notes": "two unicorns, a crystal castle behind them"
+      },
+      {
+        "name": "Unicorn By Forest Pond",
+        "detail": 3,
+        "notes": "unicorn drinking at a pond with its reflection, trees, lanterns"
+      },
+      {
+        "name": "Unicorn With Flower Crown",
+        "detail": 3,
+        "notes": "unicorn with a flower crown, butterflies, flowers all around"
+      },
+      {
+        "name": "Unicorn Leaping Over Moon",
+        "detail": 1,
+        "notes": "one unicorn leaping over a crescent moon, stars"
+      },
+      {
+        "name": "Baby Unicorn Among Giant Flowers",
+        "detail": 2,
+        "notes": "one young unicorn among oversized flowers. There is no second, adult unicorn."
+      },
+      {
+        "name": "Royal Unicorn With Flag",
+        "detail": 2,
+        "notes": "unicorn in decorated harness with a crown and flag"
+      }
+    ],
+    "artwork_slug": "unicorn-coloring-pages"
+  },
+  "valentines-day-coloring-pages": {
+    "url": "/valentines-day-coloring-pages/",
+    "key": "valentines day coloring pages",
+    "key_variants": [
+      {
+        "keyword": "happy birthday coloring pages",
+        "volume": 9900
+      },
+      {
+        "keyword": "thanksgiving day coloring pages",
+        "volume": 5400
+      },
+      {
+        "keyword": "birthday coloring pages",
+        "volume": 4400
+      },
+      {
+        "keyword": "mothers day coloring pages",
+        "volume": 4400
+      },
+      {
+        "keyword": "st patrick's day coloring pages",
+        "volume": 4400
+      }
+    ],
+    "volume": 12100,
+    "kd": 27,
+    "ai_overview": false,
+    "axis": "season-holiday",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Bears With Valentine Pattern",
+      "Bears Sharing A Heart",
+      "Heart Wreath Of Roses",
+      "Puppies At Heart Mailbox",
+      "Lovebirds On A Branch",
+      "Valentine Cupcakes And Cookies",
+      "Bunny With Flower Bouquet",
+      "Heart Balloons And Gifts",
+      "Kittens Wrapped In Blanket",
+      "Rose Frame With Heart"
+    ],
+    "artwork_slug": "valentines-day-coloring-pages"
+  },
+  "winter-coloring-pages": {
+    "url": "/winter-coloring-pages/",
+    "key": "winter coloring pages",
+    "key_variants": [
+      {
+        "keyword": "winter activities coloring pages",
+        "volume": 3600
+      },
+      {
+        "keyword": "cute winter coloring pages",
+        "volume": 720
+      },
+      {
+        "keyword": "adult coloring pages winter",
+        "volume": 590
+      },
+      {
+        "keyword": "children's winter coloring pages",
+        "volume": 590
+      },
+      {
+        "keyword": "winter coloring pages for adults",
+        "volume": 590
+      }
+    ],
+    "volume": 18100,
+    "kd": 19,
+    "ai_overview": false,
+    "axis": "season-holiday",
+    "sheets": 10,
+    "sheet_subjects": [
+      "Polar Bear With Sled",
+      "Snowman With Animal Friends",
+      "Fox And Snowman By Cottage",
+      "Animals Sledding Down Hill",
+      "Fox By Snowy Cottage",
+      "Snowman By Bridge Cottage",
+      "Snowman With Squirrel And Rabbits",
+      "Fox And Bear By Snowman",
+      "Foxes In Winter Treehouse",
+      "Deer By Snowy Cottage"
+    ],
+    "artwork_slug": "winter-coloring-pages"
+  }
+}

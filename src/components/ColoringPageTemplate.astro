@@ -3,7 +3,8 @@ import Ph from "./Ph.astro";
 import { artworkNumbers } from "../lib/artwork";
 import type { Candidate } from "../lib/pagemap";
 import {
-  h1 as getH1, shortAnswer, params, printTips, faqs, relatedSearches, titleCase,
+  h1 as getH1, shortAnswer, params, printTipsFor, faqs, relatedSearches, titleCase,
+  gridHeading, aboutHeading, printHeading, aboutParagraphs,
 } from "../lib/pagecopy";
 import { adjacentCombos, pageHubs, liveMembers } from "../lib/taxonomy";
 import { sheetName } from "../data/sheetnames";
@@ -18,6 +19,8 @@ const H1 = getH1(page);
 const answer = shortAnswer(page);
 const rows = params(page);
 const pageFaqs = faqs(page);
+const tips = printTipsFor(page);
+const about = aboutParagraphs(page);
 const related = relatedSearches(page);
 const adjacent = adjacentCombos(page, 6);
 const hubs = pageHubs(page);
@@ -133,13 +136,13 @@ const ld = [breadcrumbLd(crumbs), faqLd(pageFaqs), imageGalleryLd(H1, url, galle
 <!-- ===== Block 3 + 4: preview grid with per-card actions (+ ad after 8th) ===== -->
 <section class="cp-grid-sec">
   <div class="container">
-    <h2>Free printable {noun} coloring pages</h2>
+    <h2>{gridHeading(page, `Free printable ${noun} coloring pages`)}</h2>
     <div class="cp-grid" id="cp-grid">
       {named.map(({ n, name }) => (
         <>
           <article class="cp-card">
             <label class="pick"><input type="checkbox" class="cp-pick" data-title={name} /></label>
-            <div class="cp-thumb"><Ph asset={`${page.slug}/page-${n}.png`} label={`${name} — ${H1.toLowerCase()}`} ratio="3/4" line={true} /></div>
+            <div class="cp-thumb"><Ph asset={`${page.slug}/page-${n}.png`} label={name} ratio="3/4" line={true} /></div>
             <h3 class="cp-title">{name}</h3>
             <div class="cp-meta">
               <span class="badge badge-age">{page.ages}</span>
@@ -180,15 +183,16 @@ const ld = [breadcrumbLd(crumbs), faqLd(pageFaqs), imageGalleryLd(H1, url, galle
 <section>
   <div class="container two-col">
     <div>
-      <h2>About this coloring pack</h2>
+      <h2>{aboutHeading(page, "About this coloring pack")}</h2>
+      {about.map((p) => <p>{p}</p>)}
       <table class="params">
         <tbody>{rows.map((r) => (<tr><th>{r.label}</th><td>{r.value}</td></tr>))}</tbody>
       </table>
     </div>
     <div>
-      <h2>How to print these {noun} pages</h2>
+      <h2>{printHeading(page, `How to print these ${noun} pages`)}</h2>
       <div class="howto-art" aria-hidden="true"><Ph asset="misc/printer.png" ratio="4/3" /></div>
-      <ul class="tips">{printTips.map((t) => <li>{t}</li>)}</ul>
+      <ul class="tips">{tips.map((t) => <li>{t}</li>)}</ul>
     </div>
   </div>
 </section>
